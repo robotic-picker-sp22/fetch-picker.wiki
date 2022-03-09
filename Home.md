@@ -1,27 +1,25 @@
 Welcome to the CSE 481C! A list of labs for the class is below.
 
-## Week 2
+## Week 1
 - [[Getting set up]]
 - [[Lab 0: Introduction and ROS tutorials]]
 
+## Week 2
+- [[Lab 1: Starting ROS and the simulator and getting the starter code]]
+- [[Lab 2: Controlling the base]]
+- [[Lab 3: Controlling the gripper]]
+- [[Lab 4: Gripper on the real robot]]
+- [[Lab 5: Controlling the torso]]
+- [[Lab 6: Controlling the head]]
+- [[Lab 7: Controlling the arm]]
+- [[Lab 8: Reading joint states]]
+- [[Lab 9: Robot web applications]]
+- [[Lab 10: Robot web interfaces]]
+
+Note: After Lab 4, it is possible for one or two members of your team to split off and go straight to Lab 10 (read over Lab 9 first).
+
+<!-- 
 ## Week 3
-Note: After Lab 4, it is possible for one or two members of your team to split off and go straight to Lab 10 (read over Lab 9 first). Labs 3 and 7 are only applicable for Fetch. Users of Kuri are encouraged to read them, but they are not required.
-
-- [[Lab 1: Starting ROS and the simulator and getting the starter code (both)]]
-- [[Lab 2: Controlling the base (both)]]
-- [[Lab 3: Controlling the gripper (Fetch)]]
-- [[Lab 4: Gripper on the real robot (Fetch)]]
-- [[Lab 4b: Chest LEDs on the real robot (Kuri)]]
-- [[Lab 5: Controlling the torso (Fetch)]]
-- [[Lab 5b: Controlling the eyelids (Kuri)]]
-- [[Lab 6: Controlling the head (Fetch)]]
-- [[Lab 6b: Controlling the head (Kuri)]]
-- [[Lab 7: Controlling the arm (Fetch)]]
-- [[Lab 8: Reading joint states (both)]]
-- [[Lab 9: Robot web applications (both)]]
-- [[Lab 10: Robot web interfaces (both)]]
-
-## Week 4
 Roughly: Labs 11-13, 14-15, and 16-18 can be done concurrently. All labs should work on both robots, though Kuri updates are incoming.
 - [[Lab 11: Visualizations in ROS with RViz]] (both)
 - [[Lab 12: Creating Custom Visualizations in RViz using Markers]] (both)
@@ -86,4 +84,5 @@ Please let the course staff know if there's a tutorial you'd like to see!
 - [[Tutorial: Straight line arm motion]] (Fetch)
 - [[Tutorial: Robot sound and speech]] (Fetch)
 
+-->
 

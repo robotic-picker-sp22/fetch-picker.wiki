@@ -39,9 +39,9 @@ ssh-copy-id teamN@HOSTNAME
 ```
 
 Even without having to type your password, it may be annoying to open multiple SSH windows.
-You can use tools like [tmux](https://github.com/hcrlab/wiki/blob/master/development_environment_setup/tmux.md) to maintain multiple virtual terminals within a single SSH session.
+You can use tools like [tmux](https://github.com/hcrlab/wiki/wiki/Development-Environment%3A-tmux) to maintain multiple virtual terminals within a single SSH session.
 
-* [More documentation on SSH](https://github.com/hcrlab/wiki/blob/master/development_environment_setup/ssh.md)
+* [More documentation on SSH](https://github.com/hcrlab/wiki/wiki/Development-Environment%3A-ssh)
 
 Note that using SSH, you will not be able to access any GUIs.
 
@@ -76,7 +76,7 @@ You can install Ubuntu 14.04 on your own computer.
 You can search online for how to do this or ask the course staff for help.
 
 ## Ubuntu 14.04 setup
-If you have installed Ubuntu 14.04 via dual-booting or a virtual machine, follow the [course software installation instructions](https://github.com/cse481wi19/cse481wi19/tree/indigo-devel/course_setup).
+If you have installed Ubuntu 14.04 via dual-booting or a virtual machine, follow the [course software installation instructions](https://github.com/robotic-picker-sp22/fetch-picker/tree/indigo-devel/course_setup).
 
 ---
 Next: [[Lab 0: Introduction and ROS tutorials]]

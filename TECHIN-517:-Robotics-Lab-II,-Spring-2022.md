@@ -1,6 +1,6 @@
 ## Week 1
 - [[Getting set up]]
-- (Optional refresher) [[Lab 0: Introduction and ROS tutorials]]
+- [[Lab 0: Introduction and ROS tutorials]] (Optional refresher)
 - [[Lab 1: Starting ROS and the simulator and getting the starter code]]
 - [[Lab 2: Controlling the base]]
 - [[Lab 3: Controlling the gripper]]

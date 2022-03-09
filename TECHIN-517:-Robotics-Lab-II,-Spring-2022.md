@@ -8,11 +8,12 @@
 - [[Lab 5: Controlling the torso]]
 - [[Lab 6: Controlling the head]]
 - [[Lab 7: Controlling the arm]]
+
+## Week 2
 - [[Lab 8: Reading joint states]]
 - [[Lab 9: Robot web applications]]
 - [[Lab 10: Robot web interfaces]]
 
-Note: After Lab 4, it is possible for one or two members of your team to split off and go straight to Lab 10 (read over Lab 9 first).
 
 <!-- 
 ## Week 3

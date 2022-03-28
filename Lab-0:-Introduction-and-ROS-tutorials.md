@@ -5,7 +5,7 @@ We have a few twists on it for you to follow:
 
 Important notes:
 - We are using the catkin build system, not rosbuild
-- We are using ROS Indigo, not Kinetic
+- We are using ROS Noetic
 
 # `catkin_make` vs. `catkin`
 There are two tools for using catkin: `catkin_make` and `catkin` (aka [catkin tools](http://catkin-tools.readthedocs.io/en/latest/)).

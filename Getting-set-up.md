@@ -1,5 +1,5 @@
 # Course computers
-All of the course computers have ROS Indigo and Fetch software installed.
+All of the course computers have ROS Noetic and Fetch software installed.
 You are free to install other software on these computers.
 You should keep the computers up to date with software updates.
 
@@ -8,7 +8,7 @@ Some of the course computers have had trouble booting in the past.
 
 # Working remotely
 Because we only have a limited number of course computers, you may want to bring your own laptop to class.
-ROS Indigo can only be installed on Ubuntu Linux 14.04.
+ROS Noetic can only be installed on Ubuntu Linux 20.04.
 You have a few options for working with your own computers:
 * SSH
 * TeamViewer
@@ -22,20 +22,20 @@ If you have Windows, you can install the [Chrome SSH extension](https://chrome.g
 
 To SSH into a course computer, run:
 ```
-ssh teamN@HOSTNAME
+ssh capstone@HOSTNAME
 ```
-Where teamN is team1, team2, etc. and HOSTNAME is the name of your computer (roomba, unimate, silverarm, etc.)
+Where HOSTNAME is the name of your computer (lasseter, perlin, dujour, merovingian, etc.)
 
 If you are not on the University of Washington network or are working from home, run:
 ```
-ssh teamN@HOSTNAME.cs.washington.edu
+ssh capstone@HOSTNAME.cs.washington.edu
 ```
 
 Typing in your password may get tiresome.
 To set up passwordless authentication, generate a pair of SSH keys and copy them to your team's computer:
 ```
 ssh-keygen # Press Enter to accept defaults, password is optional
-ssh-copy-id teamN@HOSTNAME
+ssh-copy-id capstone@HOSTNAME
 ```
 
 Even without having to type your password, it may be annoying to open multiple SSH windows.
@@ -49,7 +49,7 @@ Note that using SSH, you will not be able to access any GUIs.
 You may install [TeamViewer v13.2](https://www.teamviewer.com/en/download/previous-versions/), which is remote desktop software that allows you to see GUIs and control the course computers. The latest version (v14) isn't compatible with Ubuntu 14.04.
 
 ## Virtual machines
-You can install Ubuntu 14.04 on a virtual machine, such as VirtualBox or VMWare.
+You can install Ubuntu 20.04 on a virtual machine, such as VirtualBox or VMWare.
 CSE offers free software here: https://www.cs.washington.edu/lab/software
 
 If you are using a VM and are having trouble getting Gazebo to load, try upgrading OpenGL and forcing software rendering:
@@ -72,11 +72,11 @@ export LIBGL_ALWAYS_SOFTWARE=1
 ```
 
 ## Dual-boot
-You can install Ubuntu 14.04 on your own computer.
+You can install Ubuntu 20.04 on your own computer.
 You can search online for how to do this or ask the course staff for help.
 
-## Ubuntu 14.04 setup
-If you have installed Ubuntu 14.04 via dual-booting or a virtual machine, follow the [course software installation instructions](https://github.com/robotic-picker-sp22/fetch-picker/tree/indigo-devel/course_setup).
+## Ubuntu 20.04 setup
+If you have installed Ubuntu 20.04 via dual-booting or a virtual machine, follow the [course software installation instructions](https://github.com/robotic-picker-sp22/fetch-picker/tree/indigo-devel/course_setup).
 
 ---
 Next: [[Lab 0: Introduction and ROS tutorials]]

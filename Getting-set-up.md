@@ -46,7 +46,7 @@ You can use tools like [tmux](https://github.com/hcrlab/wiki/wiki/Development-En
 Note that using SSH, you will not be able to access any GUIs.
 
 ## TeamViewer
-You may install [TeamViewer v13.2](https://www.teamviewer.com/en/download/previous-versions/), which is remote desktop software that allows you to see GUIs and control the course computers. The latest version (v14) isn't compatible with Ubuntu 14.04.
+You may install [TeamViewer](https://www.teamviewer.com/en-us/download/linux/), which is remote desktop software that allows you to see GUIs and control the course computers.
 
 ## Virtual machines
 You can install Ubuntu 20.04 on a virtual machine, such as VirtualBox or VMWare.

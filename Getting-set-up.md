@@ -49,7 +49,8 @@ Note that using SSH, you will not be able to access any GUIs.
 You may install [TeamViewer](https://www.teamviewer.com/en-us/download/linux/), which is remote desktop software that allows you to see GUIs and control the course computers.
 
 ## Virtual machines
-You can install Ubuntu 20.04 on a virtual machine, such as VirtualBox or VMWare.
+You can install Ubuntu 20.04 on a virtual machine, such as VirtualBox or VMWare. Give at most half of your memory for the VM.
+
 CSE offers free software here: https://www.cs.washington.edu/lab/software
 
 If you are using a VM and are having trouble getting Gazebo to load, try upgrading OpenGL and forcing software rendering:

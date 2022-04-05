@@ -78,7 +78,7 @@ You should see the following:
 
 
 # Save the starter code to your team's repository
-You should have received an invitation to join the CSE 481C Github organization: https://github.com/cse481wi19.
+You should have received an invitation to join the CSE 481C Github organization: https://github.com/robotic-picker-sp22.
 
 You should keep your code and data backed up to the cloud, since our course computers have had some issues in the past.
 Your team will back up your code to Github as part of the CSE 481C Github organization.
@@ -86,11 +86,11 @@ Your team will back up your code to Github as part of the CSE 481C Github organi
 To do this, first change the url of the `origin` remote.
 **Change teamNUMBER** to team1, team2, etc.:
 ```
-git remote set-url origin git@github.com:cse481wi19/teamNUMBER.git
-git push -u origin indigo-devel
+git remote set-url origin git@github.com:robotic-picker-sp22/teamNUMBER.git
+git push -u origin noetic-devel
 ```
 
 Do this now.
-Verify that your code has been pushed by visiting https://github.com/cse481wi19/teamNUMBER.
-If you do not see your code, switch to the `indigo-devel` branch.
-If possible, change default branch from `master` to `indigo-devel` and delete the `master` branch.
+Verify that your code has been pushed by visiting https://github.com/robotic-picker-sp22/teamNUMBER.
+If you do not see your code, switch to the `noetic-devel` branch.
+If possible, change default branch from `master` to `noetic-devel` and delete the `master` branch.

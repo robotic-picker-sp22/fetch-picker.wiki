@@ -32,8 +32,8 @@ catkin build
 ## Download the course starter code
 ```
 cd ~/catkin_ws/src
-git clone git@github.com:cse481wi19/cse481wi19.git
-cd cse481wi19
+git clone https://github.com/robotic-picker-sp22/fetch-picker.git
+cd fetch-picker
 ```
 
 Build your workspace:

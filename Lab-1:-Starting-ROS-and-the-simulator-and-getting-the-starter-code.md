@@ -83,7 +83,7 @@ You should see the following:
 
 
 # Save the starter code to your team's repository
-You should have received an invitation to join the Robotic Picker Project Github organization: https://github.com/robotic-picker-sp22.
+You should have received an invitation to join the Robotic Picker Project Github organization: https://github.com/robotic-picker-sp22. Create a public repository called teamNUMBER. **Change teamNUMBER** to team1, team2, etc.
 
 You should keep your code and data backed up to the cloud, since our course computers have had some issues in the past.
 Your team will back up your code to Github as part of the Robotic Picker Project Github organization.

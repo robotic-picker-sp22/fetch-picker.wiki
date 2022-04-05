@@ -2,10 +2,6 @@ In this lab, we will see how to make web interfaces for controlling your robot.
 For your projects, you may use whatever web programming framework you like.
 But, these labs will use [Polymer](https://www.polymer-project.org/).
 
-# Note for Kuri Users
-
-The following tutorial, built on [[Lab 9: Robot web applications (both)]] is for Fetch teleop and the Fetch torso. However, the same instructions should work (with some swapped topic names) for the Kuri teleop and the Kuri *eyelids*.
-
 # Robot web tools tutorials
 Go to the [Robot Web Tools](http://robotwebtools.org/tools.html) website.
 Notice that each of the three libraries, roslibjs, ros2djs, and ros3djs, have tutorials.

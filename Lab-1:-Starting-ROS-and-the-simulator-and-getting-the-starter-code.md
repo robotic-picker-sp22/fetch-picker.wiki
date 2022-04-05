@@ -69,11 +69,6 @@ Fetch
 roslaunch fetch_gazebo playground.launch
 ```
 
-Kuri
-```
-roslaunch kuri_gazebo kuri_gazebo.launch
-```
-
 The very first time you run the simulator on a new computer, it will take some time to start up.
 If it doesn't appear to work after a minute or so, shut down the simulator with Ctrl-C and restart it.
 It may take several tries.

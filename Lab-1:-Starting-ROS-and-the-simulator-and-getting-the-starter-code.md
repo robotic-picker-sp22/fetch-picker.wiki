@@ -33,7 +33,11 @@ catkin build
 ```
 cd ~/catkin_ws/src
 git clone https://github.com/robotic-picker-sp22/fetch-picker.git
-cd fetch-picker
+cd ~/catkin_ws/src/fetch-picker/fetch_gazebo
+git clone --recurse-submodules -j8 https://github.com/fetchrobotics/fetch_gazebo.git
+cd ~/catkin_ws/src/fetch-picker/simple_grasping
+git clone --recurse-submodules -j8 https://github.com/mikeferguson/simple_grasping.git 
+
 ```
 
 Build your workspace:

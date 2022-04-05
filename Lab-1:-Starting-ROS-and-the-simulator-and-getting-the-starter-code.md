@@ -37,6 +37,7 @@ cd ~/catkin_ws/src/fetch-picker/fetch_gazebo
 git clone --recurse-submodules -j8 https://github.com/fetchrobotics/fetch_gazebo.git
 cd ~/catkin_ws/src/fetch-picker/simple_grasping
 git clone --recurse-submodules -j8 https://github.com/mikeferguson/simple_grasping.git 
+sudo apt-get install ros-noetic-grasping-msgs
 
 ```
 

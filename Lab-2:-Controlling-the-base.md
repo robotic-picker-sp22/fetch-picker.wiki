@@ -1,8 +1,6 @@
 **Fetch:** The Fetch Research Edition manual can be found at http://docs.fetchrobotics.com/.
 All of its content is worth reading, but we are particularly interested in the [API overview](http://docs.fetchrobotics.com/api_overview.html).
 
-**Kuri:** For this lab, the way to control Kuri is *identical* to Fetch, so feel free to use the Fetch API.
-
 # Read the **Base Interface** section
 Read the **Base Interface** section, then answer these questions:
 
@@ -14,8 +12,6 @@ Read the **Base Interface** section, then answer these questions:
 
 In ROS, topics can be re-mapped to different names. Remember that you can see a list of ROS topics by running:
 ```rostopic list```
-
-**Kuri:** If the topic doesn't exactly match the Fetch documentation, look at the topic list to see which existing topic is most likely to match.
 
 # Keyboard teleop
 The starter code partially implements keyboard teleop for the Fetch, in `applications/scripts/keyboard_teleop.py`.

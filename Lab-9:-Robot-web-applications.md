@@ -32,9 +32,6 @@ If you are testing a backend and the frontend is not yet completed, you can send
 If you are testing a frontend and the backend is not yet completed, you can similarly simulate the behavior of the backend using `rostopic pub`.
 Typically, the frontend and backend will interface only using ROS communication mechanisms.
 
-# Note for Kuri Users
-The following tutorial goes through how to implement the interface for Fetch teleop and the Fetch torso. Based on these instructions, you should be able to create a similar interface for Kuri teleop and the Kuri *eyelids*.
-
 # Create a web teleop package
 In this lab, we will start developing the starter code for a web-based teleoperation interface.
 In the starter project, we will have a web interface that allows us to:

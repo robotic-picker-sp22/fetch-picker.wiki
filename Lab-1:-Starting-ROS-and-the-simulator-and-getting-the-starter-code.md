@@ -33,13 +33,12 @@ catkin build
 ```
 cd ~/catkin_ws/src
 git clone https://github.com/robotic-picker-sp22/fetch-picker.git
-cd ~/catkin_ws/src/fetch-picker/fetch_gazebo
-git clone --recurse-submodules -j8 https://github.com/fetchrobotics/fetch_gazebo.git
-git checkout gazebo11
-cd ~/catkin_ws/src/fetch-picker/simple_grasping
+cd fetch-picker
 git clone --recurse-submodules -j8 https://github.com/mikeferguson/simple_grasping.git 
+git clone --recurse-submodules -j8 https://github.com/fetchrobotics/fetch_gazebo.git
+cd ~/catkin_ws/src/fetch-picker/fetch_gazebo
+git checkout gazebo11
 sudo apt-get install ros-noetic-grasping-msgs
-
 ```
 
 Build your workspace:
@@ -54,6 +53,7 @@ The build should complete successfully with this message, which appears whenever
 This means that all of your current terminal windows will not be aware of this package (and the package name cannot be tab-completed).
 The .bashrc files on the course computers are configured to re-source setup files, so you can just source your .bashrc:
 ```
+cd ~/catkin_ws
 source ~/.bashrc
 ```
 

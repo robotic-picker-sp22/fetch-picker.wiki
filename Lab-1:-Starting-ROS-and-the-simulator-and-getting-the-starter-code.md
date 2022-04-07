@@ -54,7 +54,7 @@ This means that all of your current terminal windows will not be aware of this p
 The .bashrc files on the course computers are configured to re-source setup files, so you can just source your .bashrc:
 ```
 cd ~/catkin_ws
-source ~/.bashrc
+source devel/setup.bash
 ```
 
 Test that the package built successfully by running:

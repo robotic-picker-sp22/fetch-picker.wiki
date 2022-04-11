@@ -17,7 +17,6 @@
 Note: After Lab 4, it is possible for one or two members of your team to split off and go straight to Lab 10 (read over Lab 9 first).
 
 ## Week 3
-Roughly: Labs 11-13, 14-15, and 16-18 can be done concurrently.
 - [[Lab 11: Visualizations in ROS with RViz]]
 - [[Lab 12: Creating Custom Visualizations in RViz using Markers]]
 - [[Lab 13: Creating Interactive Visualizations in RViz using InteractiveMarkers]]
@@ -26,6 +25,8 @@ Roughly: Labs 11-13, 14-15, and 16-18 can be done concurrently.
 - [[Lab 16: Mapping and navigation]]
 - [[Lab 17: Sending navigation goals]]
 - [[Lab 18: Map annotation from a web interface]]
+
+Note: Roughly, Labs 11-13, 14-15, and 16-18 can be done concurrently.
 
 ## Week 4
 - [[Lab 19: Cartesian space manipulation]]

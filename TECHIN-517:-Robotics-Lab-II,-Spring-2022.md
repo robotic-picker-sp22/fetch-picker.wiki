@@ -14,28 +14,32 @@
 - [[Lab 9: Robot web applications]]
 - [[Lab 10: Robot web interfaces]]
 
+## Week 3
+- [[Lab 11: Visualizations in ROS with RViz]]
+- [[Lab 12: Creating Custom Visualizations in RViz using Markers]]
+- [[Lab 13: Creating Interactive Visualizations in RViz using InteractiveMarkers]]
+- [[Lab 14: Odometry and rotations]]
+- [[Lab 15: Driving with odometry]]
+- [[Lab 16: Mapping and navigation]]
+- [[Lab 17: Sending navigation goals]]
+- [[Lab 18: Map annotation from a web interface]]
+
+Note: Roughly, Labs 11-13, 14-15, and 16-18 can be done concurrently.
+
+## Week 4
+- [[Lab 19: Cartesian space manipulation]]
+- [[Lab 20: Checking for reachability]]
+- [[Lab 21: Obstacle avoidance]]
+- [[Lab 22: Path constraints]]
+- [[Lab 23: TF]]
+- [[Lab 24: Transform arithmetic]]
+- [[Lab 25: Fast IK with IKFast]]
+- [[Lab 26: Advanced interactive markers]]
+
 
 <!-- 
-## Week 3
-Roughly: Labs 11-13, 14-15, and 16-18 can be done concurrently. All labs should work on both robots, though Kuri updates are incoming.
-- [[Lab 11: Visualizations in ROS with RViz]] (both)
-- [[Lab 12: Creating Custom Visualizations in RViz using Markers]] (both)
-- [[Lab 13: Creating Interactive Visualizations in RViz using InteractiveMarkers]] (both)
-- [[Lab 14: Odometry and rotations]] (both)
-- [[Lab 15: Driving with odometry]] (both)
-- [[Lab 16: Mapping and navigation]] (both)
-- [[Lab 17: Sending navigation goals]] (both)
-- [[Lab 18: Map annotation from a web interface]] (both)
 
 ## Week 5-6
-- [[Lab 19: Cartesian space manipulation]] (Fetch)
-- [[Lab 20: Checking for reachability]] (Fetch)
-- [[Lab 21: Obstacle avoidance]] (Fetch)
-- [[Lab 22: Path constraints]] (Fetch)
-- [[Lab 23: TF]] (Fetch)
-- [[Lab 24: Transform arithmetic]] (Fetch)
-- [[Lab 25: Fast IK with IKFast]] (Fetch)
-- [[Lab 26: Advanced interactive markers, assignment 5 tips]] (Fetch)
 - [[Lab 19b: Face detection]] (Kuri)
 - [[Lab 20b: Servoing to a face]] (Kuri)
 - [[Lab 21b: TF]] (Kuri)

@@ -16,27 +16,30 @@
 
 Note: After Lab 4, it is possible for one or two members of your team to split off and go straight to Lab 10 (read over Lab 9 first).
 
-<!-- 
 ## Week 3
-Roughly: Labs 11-13, 14-15, and 16-18 can be done concurrently. All labs should work on both robots, though Kuri updates are incoming.
-- [[Lab 11: Visualizations in ROS with RViz]] (both)
-- [[Lab 12: Creating Custom Visualizations in RViz using Markers]] (both)
-- [[Lab 13: Creating Interactive Visualizations in RViz using InteractiveMarkers]] (both)
-- [[Lab 14: Odometry and rotations]] (both)
-- [[Lab 15: Driving with odometry]] (both)
-- [[Lab 16: Mapping and navigation]] (both)
-- [[Lab 17: Sending navigation goals]] (both)
-- [[Lab 18: Map annotation from a web interface]] (both)
+Roughly: Labs 11-13, 14-15, and 16-18 can be done concurrently.
+- [[Lab 11: Visualizations in ROS with RViz]]
+- [[Lab 12: Creating Custom Visualizations in RViz using Markers]]
+- [[Lab 13: Creating Interactive Visualizations in RViz using InteractiveMarkers]]
+- [[Lab 14: Odometry and rotations]]
+- [[Lab 15: Driving with odometry]]
+- [[Lab 16: Mapping and navigation]]
+- [[Lab 17: Sending navigation goals]]
+- [[Lab 18: Map annotation from a web interface]]
 
-## Week 5-6
-- [[Lab 19: Cartesian space manipulation]] (Fetch)
-- [[Lab 20: Checking for reachability]] (Fetch)
-- [[Lab 21: Obstacle avoidance]] (Fetch)
-- [[Lab 22: Path constraints]] (Fetch)
-- [[Lab 23: TF]] (Fetch)
-- [[Lab 24: Transform arithmetic]] (Fetch)
-- [[Lab 25: Fast IK with IKFast]] (Fetch)
-- [[Lab 26: Advanced interactive markers, assignment 5 tips]] (Fetch)
+## Week 4
+- [[Lab 19: Cartesian space manipulation]]
+- [[Lab 20: Checking for reachability]]
+- [[Lab 21: Obstacle avoidance]]
+- [[Lab 22: Path constraints]]
+- [[Lab 23: TF]]
+- [[Lab 24: Transform arithmetic]]
+- [[Lab 25: Fast IK with IKFast]]
+- [[Lab 26: Advanced interactive markers]]
+
+
+<!-- 
+
 - [[Lab 19b: Face detection]] (Kuri)
 - [[Lab 20b: Servoing to a face]] (Kuri)
 - [[Lab 21b: TF]] (Kuri)
@@ -45,6 +48,7 @@ Roughly: Labs 11-13, 14-15, and 16-18 can be done concurrently. All labs should 
 - [[Lab 24b: Look-at with interactive markers]] (Kuri)
 - [[Lab 25b: Navigate near detected person]] (Kuri)
 - [[Lab 26b: Expressing social cues]] (Kuri)
+
 
 ## Week 7
 

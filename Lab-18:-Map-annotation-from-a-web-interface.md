@@ -100,7 +100,7 @@ Once you have done so, you are ready to work concurrently.
 # Common setup
 Install some packages:
 ```
-sudo apt-get install ros-indigo-rosbridge-server ros-indigo-tf2-web-republisher ros-indigo-interactive-marker-proxy
+sudo apt-get install ros-noetic-rosbridge-server ros-noetic-tf2-web-republisher ros-noetic-interactive-marker-proxy
 ```
 
 The course repo has a new package: `collada_web_server`.
@@ -148,7 +148,7 @@ vim launch/map_annotator.launch
 
 **Hint:**
 Look at the *Chess Piece* marker in the [Interactive Markers Basic Controls tutorial](http://wiki.ros.org/rviz/Tutorials/Interactive%20Markers%3A%20Basic%20Controls) to get an idea of how to create a marker that can be dragged in the XY plane.
-To get it to rotate, you will need to add another control to the interactive marker, see the [InteractiveMarkerControl definition](http://docs.ros.org/indigo/api/visualization_msgs/html/msg/InteractiveMarkerControl.html) and figure out what that is.
+To get it to rotate, you will need to add another control to the interactive marker, see the [InteractiveMarkerControl definition](http://docs.ros.org/noetic/api/visualization_msgs/html/msg/InteractiveMarkerControl.html) and figure out what that is.
 This control will not need any markers, because a rotation control renders a draggable ring by default.
 
 **Hint 2**:

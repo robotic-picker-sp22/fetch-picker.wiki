@@ -17,7 +17,7 @@ To do this, follow these steps:
 - You should be taken to the `interactive_markers` package documentation.
 - Click on "Noetic" and then click on the "Code API" link in the grey box. Most ROS packages have similar links to their Code API in the same location.
 
-  ![image](https://cloud.githubusercontent.com/assets/1175286/25160451/fad2bd16-246a-11e7-919d-94b79558bcea.png)
+  <!-- ![image](https://cloud.githubusercontent.com/assets/1175286/25160451/fad2bd16-246a-11e7-919d-94b79558bcea.png) -->
 - You will find that the `interactive_markers` documentation weirdly combines C++ and Python in a single website. To find Python documentation, click on "Namespaces", then click "interactive_markers::interactive_marker_server", then finally click "InteractiveMarkerServer". This is the documentation for the Python class `interactive_markers.interactive_marker_server.InteractiveMarkerServer`. You can navigate the site further to find other documentation.
 
 It is also useful to look at the definition of the `InteractiveMarker` message.

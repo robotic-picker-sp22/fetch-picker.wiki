@@ -15,7 +15,7 @@ However, you need to find the API documentation for Python.
 To do this, follow these steps:
 - Find documentation on interactive markers by doing a web search for "ROS interactive markers".
 - You should be taken to the `interactive_markers` package documentation.
-- Click on "Indigo" and then click on the "Code API" link in the grey box. Most ROS packages have similar links to their Code API in the same location.
+- Click on "Noetic" and then click on the "Code API" link in the grey box. Most ROS packages have similar links to their Code API in the same location.
 
   ![image](https://cloud.githubusercontent.com/assets/1175286/25160451/fad2bd16-246a-11e7-919d-94b79558bcea.png)
 - You will find that the `interactive_markers` documentation weirdly combines C++ and Python in a single website. To find Python documentation, click on "Namespaces", then click "interactive_markers::interactive_marker_server", then finally click "InteractiveMarkerServer". This is the documentation for the Python class `interactive_markers.interactive_marker_server.InteractiveMarkerServer`. You can navigate the site further to find other documentation.
@@ -23,7 +23,7 @@ To do this, follow these steps:
 It is also useful to look at the definition of the `InteractiveMarker` message.
 To do this, follow these steps:
 - Do a web search for `InteractiveMarker`
-- Click on the first result and change `kinetic` in the URL to `indigo`
+- Click on the first result and change `kinetic` in the URL to `noetic`
 
 Alternatively, use `rosmsg show visualization_msgs/InteractiveMarker -r`
 

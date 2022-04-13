@@ -45,7 +45,7 @@ This should give you an idea of how to implement the rest of the interface for y
 
 Create the package `web_teleop`:
 ```
-cd ~/catkin_ws/src/cse481c
+cd ~/catkin_ws/src/techin517
 catkin create pkg web_teleop --catkin-deps robot_api joint_state_reader roscpp rospy
 catkin build
 source ~/.bashrc

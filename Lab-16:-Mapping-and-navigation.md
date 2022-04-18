@@ -91,7 +91,7 @@ Launch files support substitution arguments, such as `$(find PKG_NAME)`, which w
 
 The second line shows how to run RViz with your navigation.rviz config file.
 You have to pass in the path to the config file using the -d option.
-Note that we use `$(find applications)` instead of hardcoding the location `/home/teamN/catkin_ws/src/cse481wi19/applications`.
+Note that we use `$(find applications)` instead of hardcoding the location `/home/teamN/catkin_ws/src/techin517/applications`.
 Also note that we give RViz an "anonymous" name using `$(anon rviz)`.
 In ROS, if two nodes have the same name, the older node will be shut down.
 Anonymous names are guaranteed to be unique, so you can launch this launch file without worrying that it will shut down a different instance of RViz that you might have running.

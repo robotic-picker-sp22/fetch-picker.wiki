@@ -65,13 +65,13 @@ Your RViz window should look like this when done:
 
 You will also want to commit your RViz config files to your code repository, so that everyone else who uses your code can see the same RViz config.
 Typically, we save the RViz config file to a folder named `config`.
-Save your config file to `~/catkin_ws/src/cse481wi19/applications/config/navigation.rviz`.
+Save your config file to `~/catkin_ws/src/techin517/applications/config/navigation.rviz`.
 
 ## Configure a launch file
 In this section, we will see how to create a launch file to automate the process of launching multiple things.
 In this case, to build a map, we need to run or launch three separate things:
 - `roslaunch fetch_navigation build_map.launch`
-- `rosrun rviz rviz -d ~/catkin_ws/src/cse481wi19/applications/config/navigation.rviz`
+- `rosrun rviz rviz -d ~/catkin_ws/src/techin517/applications/config/navigation.rviz`
 - `rosrun applications keyboard_teleop.py`
 
 Let's create a launch file in `applications/launch/build_map.launch` that does all three of these at once:

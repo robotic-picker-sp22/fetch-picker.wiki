@@ -113,7 +113,7 @@ source ~/.bashrc
 
 Create a launch file for your team:
 ```bash
-cd ~/catkin_ws/src/cse481wi19/map_annotator
+cd ~/catkin_ws/src/cse481c/map_annotator
 mkdir launch
 vim launch/map_annotator.launch
 ```
@@ -167,7 +167,7 @@ Remember to reinitialize everything (web interface pose list, interactive marker
 # Frontend team
 Create the frontend:
 ```
-cd ~/catkin_ws/src/cse481wi19/map_annotator
+cd ~/catkin_ws/src/cse481c/map_annotator
 mkdir frontend
 cd frontend
 polymer init

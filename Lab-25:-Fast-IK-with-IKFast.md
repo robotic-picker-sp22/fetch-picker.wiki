@@ -32,15 +32,15 @@ To do this, we will create modified versions of the MoveIt launch files.
 
 ```
 source ~/.bashrc
-mkdir ~/catkin_ws/src/cse481c/fetch_api/launch
-mkdir ~/catkin_ws/src/cse481c/fetch_api/config
-cd ~/catkin_ws/src/cse481c/fetch_api
+mkdir ~/catkin_ws/src/cse481c/robot_api/launch
+mkdir ~/catkin_ws/src/cse481c/robot_api/config
+cd ~/catkin_ws/src/cse481c/robot_api
 roscp fetch_moveit_config move_group.launch launch
 roscp fetch_moveit_config planning_context.launch launch
 roscp fetch_moveit_config kinematics.yaml config
 ```
 
-Edit `fetch_api/config/kinematics.yaml` to look like this:
+Edit `robot_api/config/kinematics.yaml` to look like this:
 ```yaml
 arm:
   kinematics_solver: fetch_arm_kinematics/IKFastKinematicsPlugin
@@ -56,22 +56,22 @@ arm_with_torso:
 
 Note that this new, faster IK will only work with the `arm` MoveGroup, not `arm_with_torso`.
 
-Edit `fetch_api/launch/move_group.launch` and replace this:
+Edit `robot_api/launch/move_group.launch` and replace this:
 ```xml
 <include file="$(find fetch_moveit_config)/launch/planning_context.launch" />
 ```
 with:
 ```xml
-<include file="$(find fetch_api)/launch/planning_context.launch" />
+<include file="$(find robot_api)/launch/planning_context.launch" />
 ```
 
-Finally, edit `fetch_api/launch/planning_context.launch` and replace this:
+Finally, edit `robot_api/launch/planning_context.launch` and replace this:
 ```xml
 <rosparam command="load" file="$(find fetch_moveit_config)/config/kinematics.yaml"/>
 ```
 with:
 ```xml
-<rosparam command="load" file="$(find fetch_api)/config/kinematics.yaml"/>
+<rosparam command="load" file="$(find robot_api)/config/kinematics.yaml"/>
 ```
 
 # Run MoveIt
@@ -83,7 +83,7 @@ source ~/.bashrc
 
 **From now on, this is how you launch MoveIt:**
 ```
-roslaunch fetch_api move_group.launch
+roslaunch robot_api move_group.launch
 ```
 Make sure that when you launch MoveIt, there are no red error messages.
 

@@ -179,7 +179,7 @@ Mark it as executable and push it to Github.
 #! /usr/bin/env python
 
 from moveit_python import PlanningSceneInterface
-import fetch_api
+import robot_api
 import rospy
 
 
@@ -238,7 +238,7 @@ You may also generate an SSH key pair on the robot and add it to Github, as in L
 While SSH'ed into the robot, run the code below.
 You might want to open a tmux window first, so that you don't have to keep opening terminal windows to SSH into astro.
 ```
-roslaunch fetch_api move_group.launch
+roslaunch robot_api move_group.launch
 ```
 
 Make sure you don't get any red error messages while launching MoveIt.

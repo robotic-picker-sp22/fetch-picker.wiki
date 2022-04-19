@@ -83,7 +83,7 @@ pose2.pose.orientation.w = 1
 
 You do not need to write any special code to avoid obstacles, it is all handled for you by MoveIt!
 ```py
-arm = fetch_api.Arm()
+arm = robot_api.Arm()
 def shutdown():
     arm.cancel_all_goals()
 rospy.on_shutdown(shutdown)

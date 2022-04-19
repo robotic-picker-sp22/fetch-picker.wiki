@@ -1,7 +1,30 @@
-In your next assignment, you will have to create an interactive marker of a Fetch gripper.
+Next you will develop two RViz-based robot teleoperation interfaces to control the robot's arms using what you learned in Labs 19-25.
+
+## Gripper Teleoperation Interface
+
+The first interface involves an InteractiveMarker, shaped like the robot's gripper, which can be moved around to specify a target gripper pose and send the robot to that pose. When moved around, the marker should change color to reflect whether the corresponding gripper pose is reachable by the robot or not.
+
+Here is how such an interface might look like in simulation and on the real robot (click to open video):
+
+[![image](http://i3.ytimg.com/vi/fmbaHcKUPgU/hqdefault.jpg)](https://www.youtube.com/watch?v=fmbaHcKUPgU)
+[![image](http://i3.ytimg.com/vi/n535MInCH6A/hqdefault.jpg)](https://www.youtube.com/watch?v=n535MInCH6A)
+
+
+## Target Teleoperation Interface
+
+The second interface involves an InteractiveMarker corresponding to a world object, as well as gripper poses relative to this object, which can all be moved around. You will use transform arithmetic to compute "pre-grasp", "grasp", and "lift" poses for the gripper relative to the current pose of the object. Make sure the visualization indicates whether the displayed object pose allows all gripper poses associated with it to be reachable or not. 
+
+Here is how such an interface might look like in simulation and on the real robot (click to open video):
+
+[![image](http://i3.ytimg.com/vi/Scc5ph2ZA0s/hqdefault.jpg)](https://www.youtube.com/watch?v=Scc5ph2ZA0s)
+[![image](http://i3.ytimg.com/vi/ROa3rsWNPGg/hqdefault.jpg)](https://www.youtube.com/watch?v=ROa3rsWNPGg)
+
+
+To build these interfaces, you will need to create an interactive marker of a Fetch gripper.
 The marker needs to have a clickable menu to go to the gripper pose, open the gripper, or close the gripper.
 You also need to change the color of the gripper depending on whether an IK solution was found for that pose.
 This lab goes over how to accomplish some of these tasks.
+
 
 # IKFast
 Make sure you have completed the previous lab on getting IKFast working.
@@ -127,12 +150,12 @@ Then, reinsert your `InteractiveMarker` to your interactive marker server and ca
 
 # Running on the real robot
 
-Make sure that you can execute the assignment tasks in simulation with the blue cube before trying it on the real robot.
+Make sure that you can control the robot to perform a pick up in simulation with the blue cube, before trying it on the real robot.
 
 The robot's wireless connection is very slow for some reason.
 While we address this issue, you will need to take the following steps:
 1. Update your code
-1. Add assignment 5 obstacles file to your repository
+1. Add the Lab 26 obstacles file to your repository
 1. Ship your code to the robot
 1. Run MoveIt on the robot
 1. Add the obstacles and position the robot
@@ -147,9 +170,9 @@ im_server = InteractiveMarkerServer('gripper_im_server', q_size=2)
 auto_pick_server = InteractiveMarkerServer('auto_pick_im_server', q_size=2)
 ```
 
-## 2. Assignment 5 obstacles file
-You **must** run this code to add the bottom and top shelves of the classroom into the PlanningScene.
-Add this code to your repository in `applications/scripts/a5_obstacles.py`.
+## 2. Obstacles file
+You **must** run this code to add the bottom and top parts of the shelf into the PlanningScene.
+Add this code to your repository in `applications/scripts/lab22_obstacles.py`.
 Mark it as executable and push it to Github.
 
 ```py
@@ -168,12 +191,12 @@ def wait_for_time():
 
 
 def print_usage():
-    print 'Usage: rosrun applications a5_obstacles.py'
+    print 'Usage: rosrun applications lab26_obstacles.py'
     print 'Drive the robot until the PlanningScene lines up with the point cloud.'
 
 
 def main():
-    rospy.init_node('a5_obstacles')
+    rospy.init_node('lab26_obstacles')
     wait_for_time()
 
     planning_scene = PlanningSceneInterface('base_link')
@@ -201,7 +224,7 @@ mkdir -p ~/catkin_ws/src
 cd ~/catkin_ws
 catkin init
 cd ~/catkin_ws/src
-git clone https://github.com/cse481wi18/teamN.git cse481c
+git clone https://github.com/fetch-picker/teamN.git fetch-picker
 catkin build
 source ~/.bashrc
 ```
@@ -279,21 +302,3 @@ It often helps to isolate any terminal windows in which you run `setrobot astro`
 
 ## If the arm stops working
 If the arm stops working, SSH into the robot and [reset the breakers](http://docs.fetchrobotics.com/api_overview.html#resetting-breakers).
-
-# Assignment videos
-Here are some videos of what your assignment might look like.
-
-Gripper teleop (simulation):
-
-[![image](http://i3.ytimg.com/vi/fmbaHcKUPgU/hqdefault.jpg)](https://www.youtube.com/watch?v=fmbaHcKUPgU)
-
-Gripper teleop (real robot):
-
-[![image](http://i3.ytimg.com/vi/n535MInCH6A/hqdefault.jpg)](https://www.youtube.com/watch?v=n535MInCH6A)
-
-Gripper teleop with automated pick sequence (simulation):
-
-[![image](http://i3.ytimg.com/vi/Scc5ph2ZA0s/hqdefault.jpg)](https://www.youtube.com/watch?v=Scc5ph2ZA0s)
-
-Gripper teleop with automated pick sequence (real robot):
-[![image](http://i3.ytimg.com/vi/ROa3rsWNPGg/hqdefault.jpg)](https://www.youtube.com/watch?v=ROa3rsWNPGg)

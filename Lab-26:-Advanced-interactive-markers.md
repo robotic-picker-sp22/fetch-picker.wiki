@@ -172,7 +172,7 @@ auto_pick_server = InteractiveMarkerServer('auto_pick_im_server', q_size=2)
 
 ## 2. Obstacles file
 You **must** run this code to add the bottom and top parts of the shelf into the PlanningScene.
-Add this code to your repository in `applications/scripts/lab22_obstacles.py`.
+Add this code to your repository in `applications/scripts/lab26_obstacles.py`.
 Mark it as executable and push it to Github.
 
 ```py
@@ -257,7 +257,7 @@ rosrun rviz rviz
 
 While SSH'ed into the robot, add the obstacles:
 ```
-rosrun applications a5_obstacles.py
+rosrun applications lab26_obstacles.py
 ```
 
 The obstacles are specified in the `base_link` frame.

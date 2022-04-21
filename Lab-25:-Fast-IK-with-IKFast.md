@@ -43,7 +43,7 @@ roscp fetch_moveit_config kinematics.yaml config
 Edit `robot_api/config/kinematics.yaml` to look like this:
 ```yaml
 arm:
-  kinematics_solver: fetch_arm_kinematics/IKFastKinematicsPlugin
+  kinematics_solver: fetch_arm/IKFastKinematicsPlugin
   kinematics_solver_search_resolution: 0.005
   kinematics_solver_timeout: 0.005
   kinematics_solver_attempts: 3

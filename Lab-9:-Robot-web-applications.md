@@ -11,7 +11,7 @@ For example, if a web browser wants to subscribe to a topic, it notifies `rosbri
 
 The practical consequence of this is that you must run the `rosbridge_server` on the robot for your web apps to work:
 ```
-sudo apt-get install ros-indigo-rosbridge-server
+sudo apt-get install ros-noetic-rosbridge-server
 roslaunch rosbridge_server rosbridge_websocket.launch
 ```
 

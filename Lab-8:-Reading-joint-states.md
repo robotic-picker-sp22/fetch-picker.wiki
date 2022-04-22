@@ -22,7 +22,7 @@ We will create a library that accumulates messages on `/joint_states` and can gi
 Because this functionality is generic to many kinds of robots (not just the Fetch), we will create a separate package for it:
 
 ```
-cd ~/catkin_ws/src/techin517Sp22
+cd ~/catkin_ws/src/cse481c
 catkin create pkg joint_state_reader --catkin-deps roscpp rospy sensor_msgs
 ```
 

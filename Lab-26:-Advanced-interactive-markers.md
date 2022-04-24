@@ -172,7 +172,7 @@ auto_pick_server = InteractiveMarkerServer('auto_pick_im_server', q_size=2)
 
 ## 2. Obstacles file
 You **must** run this code to add the bottom and top parts of the shelf into the PlanningScene.
-Add this code to your repository in `applications/scripts/lab26_obstacles.py`.
+Add this code to your repository in `applications/scripts/lab26_obstacles.py`. Replace the size/position of the table with the dimensions and position of the table you will be working with.
 Mark it as executable and push it to Github.
 
 ```py
@@ -261,7 +261,7 @@ rosrun applications lab26_obstacles.py
 ```
 
 The obstacles are specified in the `base_link` frame.
-Carefully drive the robot around [using the joystick](http://docs.fetchrobotics.com/teleop.html) until the obstacles match up with the point cloud.
+Position the table and cube until the obstacles match up with the point cloud.
 It may help to change the color of the PlanningScene (e.g., to dark red) to help see the point cloud.
 It might also help to move the head around to see the top and bottom shelves.
 Finally, you should set the robot to the maximum height to improve your chances of getting good motion plans.

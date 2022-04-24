@@ -574,7 +574,7 @@ Finally, let's add the image from the robot's camera to the webpage.
 
 To do this, install the Web Video Server (also from Robot Web Tools):
 ```
-sudo apt-get install ros-indigo-web-video-server
+sudo apt-get install ros-noetic-web-video-server
 ```
 
 Then, add it to your `backend.launch`:

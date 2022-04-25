@@ -43,16 +43,17 @@ If you are not familiar with C++, consider reading through the [C++ crash course
 Labs 27-29 and Labs 30-33 can be done semi-concurrently. However, they both require the use of RViz and Gazebo.
 
 - [[Lab 27: Our first cpp package]]
-- [[Lab 28: Introduction to point cloud processing]]
-- [[Lab 29: AR tags]]
-- [[Lab 29b: ArUco Markers]]
-- [[Lab 30: Robot Programming by Demonstration]]
+- [[Lab 28: Recording and publishing point clouds]]
+- [[Lab 29: Introduction to point cloud processing]]
+- [[Lab 30: AR tags]]
+- [[Lab 30b: ArUco Markers]]
+- [[Lab 31: Robot Programming by Demonstration]]
 
 ## Week 6
-- [[Lab 31: Point cloud segmentation]]
-- [[Lab 32: Euclidean clustering]]
-- [[Lab 33: Fitting bounding boxes]]
-- [[Lab 34: Object Recognition]]
+- [[Lab 32: Point cloud segmentation]]
+- [[Lab 33: Euclidean clustering]]
+- [[Lab 34: Fitting bounding boxes]]
+- [[Lab 35: Object Recognition]]
 
 
 ## Bonus tutorials

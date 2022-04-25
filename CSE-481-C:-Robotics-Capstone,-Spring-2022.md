@@ -54,7 +54,7 @@ Labs 27-29 and Labs 30-33 can be done semi-concurrently. However, they both requ
 
 ## Bonus tutorials
 Please let the course staff know if there's a tutorial you'd like to see! More will be posted as they become relevant.
-- [[Tutorial: C++ crash course]]
+- [Tutorial: C++ crash course](https://github.com/robotic-picker-sp22/fetch-picker/wiki/Cpp-crash-course)
 - [[Tutorial: Controlling navigation speed]] (Fetch)
 - [[Tutorial: MoveIt RViz plugin]] (Fetch)
 - [[Tutorial: Straight line arm motion]] (Fetch)
@@ -90,12 +90,7 @@ Labs 27b-29b and Labs 30b-33b can be done semi-concurrently.
 
 ## Bonus tutorials
 Please let the course staff know if there's a tutorial you'd like to see!
-- [C++ crash course](https://github.com/cse481wi18/cse481wi18/wiki/Cpp-crash-course)
 - [[Tutorial: Object Recognition]] (Fetch)
-- [[Tutorial: Controlling navigation speed]] (Fetch)
-- [[Tutorial: Simulating point cloud locations]] (Fetch)
-- [[Tutorial: MoveIt RViz plugin]] (Fetch)
-- [[Tutorial: Straight line arm motion]] (Fetch)
 - [[Tutorial: Robot sound and speech]] (Fetch)
 
 -->

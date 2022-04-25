@@ -45,14 +45,16 @@ Labs 27-29 and Labs 30-33 can be done semi-concurrently. However, they both requ
 - [[Lab 27: Our first cpp package]]
 - [[Lab 28: AR tags]]
 - [[Lab 29: Robot Programming by Demonstration]]
+
+## Week 6
 - [[Lab 30: Introduction to point cloud processing]]
-- [[Lab 31: Planar segmentation]]
+- [[Lab 31: Point cloud segmentation]]
 - [[Lab 32: Euclidean clustering]]
 - [[Lab 33: Fitting bounding boxes]]
 
 ## Bonus tutorials
 Please let the course staff know if there's a tutorial you'd like to see! More will be posted as they become relevant.
-- [C++ crash course](https://github.com/cse481wi18/cse481wi18/wiki/Cpp-crash-course)
+- [[Tutorial: C++ crash course]]
 - [[Tutorial: Controlling navigation speed]] (Fetch)
 - [[Tutorial: MoveIt RViz plugin]] (Fetch)
 - [[Tutorial: Straight line arm motion]] (Fetch)

@@ -45,6 +45,7 @@ Labs 27-29 and Labs 30-33 can be done semi-concurrently. However, they both requ
 - [[Lab 27: Our first cpp package]]
 - [[Lab 28: Introduction to point cloud processing]]
 - [[Lab 29: AR tags]]
+- [[Lab 29b: ArUco Markers]]
 - [[Lab 30: Robot Programming by Demonstration]]
 
 ## Week 6

@@ -1,10 +1,4 @@
-In previous labs, we showed how the robot can detect AR tags placed in the environment.
-However, AR tags are not always the best solution, for a variety of reasons:
-- The AR tags may not always be visible
-- The tag may be larger than the object itself
-- It may be impractical, expensive, or ugly to place too many AR tags in the environment
-
-In the next few labs, we will show how to process point cloud data from the robot's head-mounted depth camera.
+In this lab, we will show how to process point cloud data from the robot's head-mounted depth camera.
 This will give you the tools you need to write your own perception pipeline.
 
 # Point clouds

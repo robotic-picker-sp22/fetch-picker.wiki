@@ -44,7 +44,7 @@ Labs 27-29 and Labs 30-33 can be done semi-concurrently. However, they both requ
 
 - [[Lab 27: Our first cpp package]]
 - [[Lab 28: AR tags]]
-- [[Lab 29: Week 7 Assignment tips]]
+- [[Lab 29: Robot Programming by Demonstration]]
 - [[Lab 30: Introduction to point cloud processing]]
 - [[Lab 31: Planar segmentation]]
 - [[Lab 32: Euclidean clustering]]

@@ -43,21 +43,23 @@ If you are not familiar with C++, consider reading through the [C++ crash course
 Labs 27-29 and Labs 30-33 can be done semi-concurrently. However, they both require the use of RViz and Gazebo.
 
 - [[Lab 27: Our first cpp package]]
-- [[Lab 28: AR tags]]
-- [[Lab 29: Robot Programming by Demonstration]]
+- [[Lab 28: Introduction to point cloud processing]]
+- [[Lab 29: AR tags]]
+- [[Lab 30: Robot Programming by Demonstration]]
 
 ## Week 6
-- [[Lab 30: Introduction to point cloud processing]]
 - [[Lab 31: Point cloud segmentation]]
 - [[Lab 32: Euclidean clustering]]
 - [[Lab 33: Fitting bounding boxes]]
+- [[Lab 34: Object Recognition]]
+
 
 ## Bonus tutorials
 Please let the course staff know if there's a tutorial you'd like to see! More will be posted as they become relevant.
 - [Tutorial: C++ crash course](https://github.com/robotic-picker-sp22/fetch-picker/wiki/Cpp-crash-course)
-- [[Tutorial: Controlling navigation speed]] (Fetch)
-- [[Tutorial: MoveIt RViz plugin]] (Fetch)
-- [[Tutorial: Straight line arm motion]] (Fetch)
+- [[Tutorial: Controlling navigation speed]]
+- [[Tutorial: MoveIt RViz plugin]]
+- [[Tutorial: Straight line arm motion]]
 
 
 <!-- 
@@ -90,7 +92,6 @@ Labs 27b-29b and Labs 30b-33b can be done semi-concurrently.
 
 ## Bonus tutorials
 Please let the course staff know if there's a tutorial you'd like to see!
-- [[Tutorial: Object Recognition]] (Fetch)
 - [[Tutorial: Robot sound and speech]] (Fetch)
 
 -->

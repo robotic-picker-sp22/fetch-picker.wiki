@@ -38,6 +38,25 @@ Note: Roughly, Labs 11-13, 14-15, and 16-18 can be done concurrently.
 - [[Lab 25: Fast IK with IKFast]]
 - [[Lab 26: Advanced interactive markers]]
 
+## Week 5
+If you are not familiar with C++, consider reading through the [C++ crash course](https://github.com/cse481wi18/cse481wi18/wiki/Cpp-crash-course) to help with this week's labs.
+Labs 27-29 and Labs 30-33 can be done semi-concurrently. However, they both require the use of RViz and Gazebo.
+
+- [[Lab 27: Our first cpp package]]
+- [[Lab 28: AR tags]]
+- [[Lab 29: Week 7 Assignment tips]]
+- [[Lab 30: Introduction to point cloud processing]]
+- [[Lab 31: Planar segmentation]]
+- [[Lab 32: Euclidean clustering]]
+- [[Lab 33: Fitting bounding boxes]]
+
+## Bonus tutorials
+Please let the course staff know if there's a tutorial you'd like to see! More will be posted as they become relevant.
+- [C++ crash course](https://github.com/cse481wi18/cse481wi18/wiki/Cpp-crash-course)
+- [[Tutorial: Controlling navigation speed]] (Fetch)
+- [[Tutorial: MoveIt RViz plugin]] (Fetch)
+- [[Tutorial: Straight line arm motion]] (Fetch)
+
 
 <!-- 
 
@@ -50,20 +69,10 @@ Note: Roughly, Labs 11-13, 14-15, and 16-18 can be done concurrently.
 - [[Lab 25b: Navigate near detected person]] (Kuri)
 - [[Lab 26b: Expressing social cues]] (Kuri)
 
-
 ## Week 7
 
 ### Fetch / Both
-If you are not familiar with C++, consider reading through the [C++ crash course](https://github.com/cse481wi18/cse481wi18/wiki/Cpp-crash-course) to help with this week's labs.
-Labs 27-29 and Labs 30-33 can be done semi-concurrently. However, they both require the use of RViz and Gazebo.
 
-- [[Lab 27: Our first cpp package]] (both)
-- [[Lab 28: AR tags]] (Fetch)
-- [[Lab 29: Week 7 Assignment tips]] (Fetch)
-- [[Lab 30: Introduction to point cloud processing]] (Fetch)
-- [[Lab 31: Planar segmentation]] (Fetch)
-- [[Lab 32: Euclidean clustering]] (Fetch)
-- [[Lab 33: Fitting bounding boxes]] (Fetch)
 
 ### Kuri
 Labs 27b-29b and Labs 30b-33b can be done semi-concurrently.

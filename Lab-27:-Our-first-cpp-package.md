@@ -6,7 +6,7 @@ We will start the perception package by writing a basic C++ program to save poin
 # Create the package
 This is the same as creating any other package:
 ```
-cd ~/catkin_ws/src/cse481c
+cd ~/catkin_ws/src/fetch-picker
 catkin create pkg perception --catkin-deps roscpp rospy
 ```
 

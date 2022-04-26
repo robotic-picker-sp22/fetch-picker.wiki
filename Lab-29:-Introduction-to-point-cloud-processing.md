@@ -216,8 +216,8 @@ void Cropper::Callback(const sensor_msgs::PointCloud2& msg) {
   ROS_INFO("Got point cloud with %ld points", cloud->size());
 
   PointCloudC::Ptr cropped_cloud(new PointCloudC());
-  Eigen::Vector4f min_pt(0.3, -1, 0.5, 1);
-  Eigen::Vector4f max_pt(0.9, 1, 1.5, 1);
+  Eigen::Vector4f min_pt(0.9, -2.0, 0.0, 1);
+  Eigen::Vector4f max_pt(1.5, 0.515878, 1.5, 1);
   pcl::CropBox<PointC> crop;
   crop.setInputCloud(cloud);
   crop.setMin(min_pt);

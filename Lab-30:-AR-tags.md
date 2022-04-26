@@ -25,7 +25,7 @@ We have already printed out some tags for you to use.
 
 ## Install
 The `ar_track_alvar` package has not been installed on the course computers.
-To install a ROS package named `package_name`, run `sudo apt-get install ros-indigo-package-name`.
+To install a ROS package named `package_name`, run `sudo apt-get install ros-noetic-package-name`.
 Install `ar_track_alvar` now.
 
 ## Configure for the Fetch

@@ -269,7 +269,7 @@ rosbag info cloud.bag
 ```
 
 # Save a point cloud from the real robot
-With six teams and one robot, finding ways to work in simulation as much as possible will be important.
+With four teams and one robot, finding ways to work in simulation as much as possible will be important.
 The next lab will introduce AR tags.
 The classroom has been set up with a few AR tags in the scene.
 
@@ -281,7 +281,7 @@ setrobot astro
 rosrun rviz rviz
 ```
 
-Then, save a point cloud:
+Then, save a point cloud. (Use astro if astro is connected to WiFi and astro-1 if astro is tethered).
 ```
 setrobot astro
 rosrun perception save_cloud tags

@@ -139,7 +139,7 @@ All of the include directories and libraries from `roscpp` and `rospy` get loade
 As we depend on more ROS packages, we just add them to the `find_package` section.
 Note: you can depend on other packages in your catkin workspace.
 
-## Writing a library
+## Writing a library (You will write your own libraries,such as the crop library in Lab 29)
 If you write an awesome algorithm and want to use it in other code, you can export it as a library.
 Assuming you wrote your algorithm in `src/awesome_algorithm.cpp` and `include/perception/awesome_algorithm.h`, here's how that looks:
 

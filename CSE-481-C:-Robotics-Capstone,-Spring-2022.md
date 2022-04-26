@@ -44,7 +44,7 @@ If you are not familiar with C++, consider reading through the [C++ crash course
 - [[Lab 27: Our first cpp package]]
 - [[Lab 28: Recording and publishing point clouds]]
 - [[Lab 29: Introduction to point cloud processing]]
-- [[Lab 30: AR tags]]
+- [[Lab 30: AR tag perception]]
 - [[Lab 31: Robot Programming by Demonstration]]
 
 ## Week 6

@@ -118,18 +118,18 @@ Note that this node just reads the saved data and continually publishes it.
 But you can do more.
 For example, suppose you have code like:
 ```
-Go to Kitchen
+Go to Shelf
 Look for soda can
 Pick up soda can
 Go to Table
 Place soda can on Table
 ```
 
-You can save two scenes: one that the robot should see in the Kitchen, and one at the Table.
+You can save two scenes: one where the robot sees the shelf, and one at the Table.
 Then, you can load the mock point cloud after arriving at each location:
 ```py
 if is_sim:
-  cloud = camera.read_cloud('kitchen.bag')
+  cloud = camera.read_cloud('shelf.bag')
 else:
   cloud = rospy.wait_for_message('head_camera/depth_registered/points', PointCloud2)
 ```

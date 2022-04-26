@@ -271,12 +271,10 @@ int main(int argc, char** argv) {
 
 Now visualize your crop in RViz.
 Here, we add a display for the cropped cloud topic, `cropped_cloud`, and change its color to AxisColor with alpha set to 0.05.
-![image](https://cloud.githubusercontent.com/assets/1175286/25727057/fec1a158-30db-11e7-846a-fd9948162ce1.png)
 
-Oops.
-This crop doesn't quite match.
+![29-3](https://user-images.githubusercontent.com/14244582/165369121-5ec3d8ad-3b67-4b47-8113-60d7f5bf6f6f.png)
 
-It will get very tedious to have to recompile our program to change hard-coded values.
+The given values might not match depending on where the shelf is placed relative to robot. It will get very tedious to have to recompile our program to change hard-coded values.
 Instead, we should read them from the parameter server:
 
 ```cpp

@@ -65,12 +65,8 @@ To actually read the poses of the AR tags, you can subscribe to the `ar_pose_mar
 rostopic echo /ar_pose_marker
 ```
 
-# Update Cropper parameters based on marker
-Next you will use marker perception to make a bin point cloud cropper that is robust to movements of the shelf.
-Create a demo called `bin_marker_cropper.py` in which the robot detects one or two AR markers attached to the shelf at a fixed configuration and updates the parameters for the cropper that you wrote in Lab 29. Since the bin remains at a fixed pose relative to the marker, the pose of the marker should help you figure out the pose of the bin as the shelf moves around. After tuning your marker-enabled smart cropper in simulation with the hallucinated data, test it on the real robot with different poses of the shelf.
-
 # Reaching for a marker
-As the last step of this lab, let's program the robot to reach to one of the hallucinated markers in simulation.
+Next, let's program the robot to reach to one of the hallucinated markers in simulation.
 
 Create a demo called `hallucinated_reach.py` in which the robot reaches for one of the AR marker locations.
 
@@ -136,3 +132,8 @@ def main():
 if __name__ == '__main__':
     main()
 ```
+
+# Update Cropper parameters based on marker
+Lastly, you will use marker perception to make a bin point cloud cropper that is robust to movements of the shelf.
+Create a demo called `bin_marker_cropper.py` in which the robot detects one or two AR markers attached to the shelf at a fixed configuration and updates the parameters for the cropper that you wrote in Lab 29. Since the bin remains at a fixed pose relative to the marker, the pose of the marker should help you figure out the pose of the bin as the shelf moves around. After tuning your marker-enabled smart cropper in simulation with the hallucinated data, test it on the real robot with different poses of the shelf.
+

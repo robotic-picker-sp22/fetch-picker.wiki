@@ -351,7 +351,8 @@ vox.filter(*output);
 Here is a somewhat busy visualization that shows the crop as a partially transparent rainbow, and the downsampled points as red dots.
 You can adjust the RViz visualization to your liking:
 
-![image](https://cloud.githubusercontent.com/assets/1175286/25727526/928713bc-30de-11e7-8e3c-9a3fcb8cabe0.png)
+![29-5](https://user-images.githubusercontent.com/14244582/165373519-d6d765c4-2169-4667-8636-f18326534243.png)
+
 
 # Min, max, and center of a point cloud
 The last part of this intro will show how to find the min, max, and center of a point cloud.

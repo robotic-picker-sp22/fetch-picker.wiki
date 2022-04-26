@@ -5,8 +5,8 @@ You might want to work on developing perceptual algorithms for the robot even wh
 Set up a representative scene in front of the robot (the warehouse shelf with objects) and record a point cloud.
 Use RViz to make sure you can see most of the shelf, then run:
 ```
-rosrun perception save_cloud tags
-rosbag info tags.bag
+rosrun perception save_cloud shelf
+rosbag info shelf.bag
 mkdir ~/data
 mv shelf.bag ~/data
 ```

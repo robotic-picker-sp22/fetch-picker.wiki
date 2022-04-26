@@ -2,9 +2,11 @@ Next, you will be developing a miniature version of a *programming by demonstrat
 This system captures the essence of how most industrial robots are programmed today.
 In PbD, you program the robot to do a task by moving its arm to a sequence of poses.
 The system saves the sequence of poses as an action and can execute the action again at a later time.
+An extra feature of the system you will be developing is that instead of saving poses in the base frame, your system will provide the option to specify poses as offsets relative to an AR marker.
 
-An extra feature of the system you will be developing is that instead of saving poses in the base frame, your system will provide the option to specify poses as offsets relative to an AR tag.
-By attaching an AR tag to an object, the robot can locate the object and execute an action like grasping the object.
+Your PbD system will allow you to: (a) save end-effector poses relative to a marker and (b) move the robot’s arm to the same relative poses after the marker has been moved. Using this system you will be able to define different actions relative to the shelf (which will have markers attached to it) in order to roughly manipulate objects that are on the shelf. You will do this simply by saving a sequence of end-effector poses and gripper states (open/closed) relative to the marker on the shelf.
+
+The system should allow you to demonstrate end-effector poses by _physically_ moving the robot's arms to the desired poses. This is called "kinesthetic teaching". You will need some kind of interface (command-line or web-based) to save poses after moving the arm to each pose. For each pose, you will need to use your interface to specify which fiducial the pose is relative to (or if the pose is relative to the robot's base or torso). Once you have finished defining an action, you should use your interface to save the action to a file. You also need to build a program executor that can load an action from a file and execute it.
 
 You should be able to use your PbD system to develop your final projects, so you will want to invest some time and do a good job with this assignment.
 

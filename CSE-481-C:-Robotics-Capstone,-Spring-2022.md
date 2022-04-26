@@ -45,7 +45,6 @@ If you are not familiar with C++, consider reading through the [C++ crash course
 - [[Lab 28: Recording and publishing point clouds]]
 - [[Lab 29: Introduction to point cloud processing]]
 - [[Lab 30: AR tags]]
-- [[Lab 30b: ArUco Markers]]
 - [[Lab 31: Robot Programming by Demonstration]]
 
 ## Week 6
@@ -64,6 +63,8 @@ Please let the course staff know if there's a tutorial you'd like to see! More w
 
 
 <!-- 
+
+- [[Lab 30b: ArUco Markers]]
 
 - [[Lab 19b: Face detection]] (Kuri)
 - [[Lab 20b: Servoing to a face]] (Kuri)

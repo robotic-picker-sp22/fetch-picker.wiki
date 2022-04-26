@@ -19,7 +19,7 @@ In this lab, we will see how to use PCL to filter point clouds using two basic o
 First, open RViz and display a saved point cloud, ideally with some objects on a tabletop surface.
 You can either use a point cloud from a previous lab or save a new one.
 ```
-rosrun perception publish_saved_cloud.py ~/data/tags.bag
+rosrun perception publish_saved_cloud.py ~/data/shelf.bag
 ```
 
 ![image](https://cloud.githubusercontent.com/assets/1175286/25724488/f9882032-30d0-11e7-803b-d52ab4a4e694.png)

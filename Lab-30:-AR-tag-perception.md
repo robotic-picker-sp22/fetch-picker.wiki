@@ -20,13 +20,12 @@ Next, run the hallucinator you wrote in Lab 28 and check RViz to see your point 
 
 
 # ar_track_alvar
-We will use the [ar_track_alvar](http://wiki.ros.org/ar_track_alvar) package to track AR tags.
+We will use the ar_track_alvar package to track AR tags. 
 We have already printed out some tags for you to use.
 
 ## Install
 The `ar_track_alvar` package has not been installed on the course computers.
-To install a ROS package named `package_name`, run `sudo apt-get install ros-noetic-package-name`.
-Install `ar_track_alvar` now.
+Run `git clone https://github.com/machinekoder/ar_track_alvar.git -b noetic-devel` in the `fetch-picker` repository.
 
 ## Configure for the Fetch
 Read the documentation for `ar_track_alvar`.

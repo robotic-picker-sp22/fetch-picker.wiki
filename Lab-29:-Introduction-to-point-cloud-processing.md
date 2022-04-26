@@ -196,14 +196,12 @@ Often, the point cloud from the robot contains areas like the floor or the walls
 You can crop a point cloud to focus your attention on a certain area.
 Another benefit of cropping a point cloud is that it reduces the amount of work you have to do, since the list of points gets smaller.
 
-Let's crop off the back wall in the point cloud shown above.
-Of course, your point cloud will be different.
-By looking at it above, we can estimate how far we should crop the point cloud.
+Let's try to first crop the whole shelf and remove everything else.
+Of course, your point cloud will be different once cropped.
 
 ![image](https://cloud.githubusercontent.com/assets/1175286/25726156/b0f290da-30d7-11e7-98c8-ad5af446a9e8.png)
 
-This point cloud is unfortunately somewhat at a diagonal relative to the base frame.
-But, it looks like we can crop the point cloud at about 0.9 meters in the X direction.
+The point cloud is somewhat at a diagonal relative to the base frame, but let's start with cropping it at about 0.9 meters in the X direction.
 
 [Eigen](https://eigen.tuxfamily.org/dox/group__TutorialMatrixArithmetic.html) is roughly the C++ equivalent of `numpy`.
 
@@ -295,8 +293,7 @@ We can update the parameter values at runtime:
 ```
 rosparam set crop_max_x 0.86
 ```
-
-You should see the visualization of your crop immediately update as you change the parameter values.
+You should see the visualization of your crop immediately update as you change the parameter values. By playing around with the different parameters try to get it to crop the whole shelf. Afterwards, change the parameters to crop a single bin on the shelf that has objects in it.
 
 ![image](https://cloud.githubusercontent.com/assets/1175286/25727139/76026798-30dc-11e7-8671-db1199b928b8.png)
 

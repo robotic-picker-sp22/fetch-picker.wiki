@@ -22,7 +22,8 @@ You can either use a point cloud from a previous lab or save a new one.
 rosrun perception publish_saved_cloud.py ~/data/shelf.bag
 ```
 
-![image](https://cloud.githubusercontent.com/assets/1175286/25724488/f9882032-30d0-11e7-803b-d52ab4a4e694.png)
+![29-1](https://user-images.githubusercontent.com/14244582/165368765-5dc70a25-0d40-4f83-9cc5-d4a58b344263.png)
+
 
 # Set up demo code
 Create a new executable file in `perception/src/point_cloud_demo.cpp`:
@@ -200,7 +201,7 @@ Another benefit of cropping a point cloud is that it reduces the amount of work 
 Let's try to first crop the whole shelf and remove everything else.
 Of course, your point cloud will be different once cropped.
 
-![image](https://cloud.githubusercontent.com/assets/1175286/25726156/b0f290da-30d7-11e7-98c8-ad5af446a9e8.png)
+![29-2](https://user-images.githubusercontent.com/14244582/165368725-4b2e8609-64ab-4dff-981d-931ebb7e01e3.png)
 
 The point cloud is somewhat at a diagonal relative to the base frame, but let's start with cropping it at about 0.9 meters in the X direction.
 

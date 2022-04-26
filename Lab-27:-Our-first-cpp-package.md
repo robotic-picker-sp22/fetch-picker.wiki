@@ -53,7 +53,7 @@ If your `package.xml` contains `<build_depend>`, `<build_export_depend>`, and `<
 We will discuss everything that goes in it.
 Ignoring comments, try to make your CMakeLists.txt look like this:
 ```cmake
-cmake_minimum_required(VERSION 2.8.3)
+cmake_minimum_required(VERSION 3.0.2)
 project(perception)
 
 find_package(catkin REQUIRED COMPONENTS

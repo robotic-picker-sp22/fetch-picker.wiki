@@ -150,7 +150,35 @@ Then, reinsert your `InteractiveMarker` to your interactive marker server and ca
 
 # Running on the real robot
 
-Make sure that you can control the robot to perform a pick up in simulation with the blue cube, before trying it on the real robot.
+Unfortunately there is a message mismatch between the moveit messages on noetic and melodic so we will have to install moveit_msgs manually:
+```
+cd fetch-picker
+git submodule add https://github.com/ros-planning/moveit_msgs.git
+cd moveit_msgs
+git checkout melodic-devel
+```
+
+Update the `CMakeLists.txt` file in the `applications/` subdirectory to contain the following:
+```
+find_package(
+  catkin REQUIRED COMPONENTS
+  roscpp
+  moveit_msgs
+  rospy
+)
+
+catkin_package(
+   CATKIN_DEPENDS moveit_msgs
+
+)
+
+include_directories(
+  include ${moveit_msgs_INCLUDE_DIRS}
+  ${catkin_INCLUDE_DIRS}
+)
+```
+
+Then run `catkin build` and you will be able to run moveit on fetch. Make sure that you can control the robot to perform a pick up in simulation with the blue cube, before trying it on the real robot.
 
 The robot's wireless connection is very slow for some reason.
 While we address this issue, you will need to take the following steps:

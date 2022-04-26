@@ -6,11 +6,8 @@ AR tags are easy to use, but requiring too many AR tags to be put in the environ
 
 # Recording perception data with markers
 We have distributed AR tags randomly to each group.
-Take turns with other teams to set up your markers on the shelf and record a point cloud.
-Feel free to stick one of the tags on the wall with blue tape.
-Also, leave one where you think the robot's arm could feasibly reach (this will be useful later).
-
-Use RViz to make sure you can see all three, then run:
+Take turns with other teams to set up your markers on the shelf using blue tape and record a point cloud.
+Use RViz to make sure you can see at least three markers, then run:
 ```
 rosrun perception save_cloud tags
 rosbag info tags.bag
@@ -68,14 +65,18 @@ To actually read the poses of the AR tags, you can subscribe to the `ar_pose_mar
 rostopic echo /ar_pose_marker
 ```
 
-# Reaching for a hallucinated marker
-As the last step of this lab, let's program the robot to reach for one of the markers in simulation.
+# Update Cropper parameters based on marker
+Next you will use marker perception to make a bin point cloud cropper that is robust to movements of the shelf.
+Create a demo called `bin_marker_cropper.py` in which the robot detects one or two AR markers attached to the shelf at a fixed configuration and updates the parameters for the cropper that you wrote in Lab 29. Since the bin remains at a fixed pose relative to the marker, the pose of the marker should help you figure out the pose of the bin as the shelf moves around. After tuning your marker-enabled smart cropper in simulation with the hallucinated data, test it on the real robot with different poses of the shelf.
 
-Create a demo called `hallucinated_reach.py` in which the robot reaches the AR marker locations and reaches for one of them.
+# Reaching for a marker
+As the last step of this lab, let's program the robot to reach to one of the hallucinated markers in simulation.
+
+Create a demo called `hallucinated_reach.py` in which the robot reaches for one of the AR marker locations.
 
 Hints:
 - Run `rostopic echo /ar_pose_marker` to get a sample of the data. Pay close attention to the headers and frame_ids.
-- arm.move_to_pose commands a position for the `wrist_roll_link`, not the `gripper_link`. Therefore, the wrist should move over one of the markers. It's okay for your gripper to collide with the scene in this lab because we are just demonstrating the functionality of the system. It will be up to you to put together a working system for your projects :).
+- arm.move_to_pose commands a position for the `wrist_roll_link`, not the `gripper_link`. Therefore, the wrist should move over one of the markers. It's okay for your gripper to collide with the scene in this lab because we are just demonstrating the functionality of the system.
 - Be sure to run MoveIt before running this code
 - Raise the torso to full height before starting
 - It is normal for some markers to not be found. If none of them are found (or none of them are reachable), try setting up your tags differently and recording more point clouds.

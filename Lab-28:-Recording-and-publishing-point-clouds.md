@@ -67,7 +67,7 @@ Finally, in `perception/CMakeLists.txt`, uncomment `catkin_python_setup()`.
 
 Now, run `catkin build`.
 
-Add a demo to `applications` that just reads a point cloud and republishes it:
+Add a demo file `publish_saved_cloud.py` to `applications` that just reads a point cloud and republishes it:
 ```py
 #!/usr/bin/env python 
 

@@ -105,9 +105,9 @@ Program execution | Real world | Enabled
 
 To demonstrate the capabilities of your PbD system you will program (by demonstration) three robot actions relative to a shelf bin whose location relative to an AR marker is fixed. For these actions we will assume that the bin has only one relatively compliant item in it.
 
-1. Push-in: The first action should move the robot's gripper in front of the bin and poke it into the bin slightly to move a centrally located item further into the shelf (e.g. to correct for any overhang). 
-2. Pull-out: The second action should move the robot's gripper into the bin close to the top, move it downwards to make contact with a centrally located object, and then pull it outwards to drop it into a tote on the floor.
-3. Pick-and-place: The third action should approach the bin at the center with an open gripper, move inwards to make contact with the object, then close the gripper and extract the object by moving backwards. It should then move the object close above the tote and drop it in. 
+1. **Push-in:** The first action should move the robot's gripper in front of the bin and poke it into the bin slightly to move a centrally located item further into the shelf (e.g. to correct for any overhang). 
+2. **Pull-out:** The second action should move the robot's gripper into the bin close to the top, move it downwards to make contact with a centrally located object, and then pull it outwards to drop it into a tote on the floor.
+3. **Pick-and-place:** The third action should approach the bin at the center with an open gripper, move inwards to make contact with the object, then close the gripper and extract the object by moving backwards. It should then move the object close above the tote and drop it in. 
 
 Obviously, these actions will only work with certain objects in certain configurations, as they are relative to the shelf, not the object itself. That's fine for now. When you make a video of the actions you programmed make sure to demonstrate actions that succeed. So if you find that the action fails when you test it, you need to go back and re-define your actions differently (e.g. try having a different number of poses, using different pose configurations, or adjusting the motion speed) or change the object configuration.
 

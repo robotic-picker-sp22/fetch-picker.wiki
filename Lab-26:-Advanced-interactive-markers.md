@@ -169,7 +169,6 @@ find_package(
 
 catkin_package(
    CATKIN_DEPENDS moveit_msgs
-
 )
 
 include_directories(

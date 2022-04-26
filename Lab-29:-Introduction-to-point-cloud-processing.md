@@ -295,7 +295,8 @@ rosparam set crop_max_x 0.86
 ```
 You should see the visualization of your crop immediately update as you change the parameter values. By playing around with the different parameters try to get it to crop the whole shelf. Afterwards, change the parameters to crop a single bin on the shelf that has objects in it.
 
-![29-4](https://user-images.githubusercontent.com/14244582/165370464-06238612-03c6-4402-aef3-ed257000ed1d.png)
+
+![29-4](https://user-images.githubusercontent.com/14244582/165373876-105455aa-ef3a-4235-8f13-e5352fe01641.png)
 
 
 Other point cloud operations work in the same way as `CropBox`.

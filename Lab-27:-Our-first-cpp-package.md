@@ -102,7 +102,7 @@ Hopefully, you already have some experience building C++ code.
 If so, then you know that to build a program, you run `g++` like this:
 ```
 # NOT a real command. Illustration purpose only.
-g++ save_cloud_main.cpp -I /opt/ros/indigo/include -lroscpp -o save_cloud
+g++ save_cloud_main.cpp -I /opt/ros/noetic/include -lroscpp -o save_cloud
 ```
 
 This says:

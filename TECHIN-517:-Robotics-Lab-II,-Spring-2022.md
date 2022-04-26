@@ -36,32 +36,30 @@ Note: Roughly, Labs 11-13, 14-15, and 16-18 can be done concurrently.
 - [[Lab 25: Fast IK with IKFast]]
 - [[Lab 26: Advanced interactive markers]]
 
+## Week 5
+If you are not familiar with C++, consider reading through the [C++ crash course](https://github.com/cse481wi18/cse481wi18/wiki/Cpp-crash-course) to help with this week's labs.
+
+- [[Lab 27: Our first cpp package]]
+- [[Lab 28: Recording and publishing point clouds]]
+- [[Lab 29: Introduction to point cloud processing]]
+- [[Lab 30: AR tag perception]]
+- [[Lab 31: Robot Programming by Demonstration]]
+
+## Week 6
+- [[Lab 32: Point cloud segmentation]]
+- [[Lab 33: Euclidean clustering]]
+- [[Lab 34: Fitting bounding boxes]]
+- [[Lab 35: Object Recognition]]
+
+
+## Bonus tutorials
+Please let the course staff know if there's a tutorial you'd like to see! More will be posted as they become relevant.
+- [Tutorial: C++ crash course](https://github.com/robotic-picker-sp22/fetch-picker/wiki/Cpp-crash-course)
+- [[Tutorial: Controlling navigation speed]]
+- [[Tutorial: MoveIt RViz plugin]]
+- [[Tutorial: Straight line arm motion]]
 
 <!-- 
-
-## Week 5-6
-- [[Lab 19b: Face detection]] (Kuri)
-- [[Lab 20b: Servoing to a face]] (Kuri)
-- [[Lab 21b: TF]] (Kuri)
-- [[Lab 22b: Transform arithmetic]] (Kuri)
-- [[Lab 23b: Implementing look-at]] (Kuri)
-- [[Lab 24b: Look-at with interactive markers]] (Kuri)
-- [[Lab 25b: Navigate near detected person]] (Kuri)
-- [[Lab 26b: Expressing social cues]] (Kuri)
-
-## Week 7
-
-### Fetch / Both
-If you are not familiar with C++, consider reading through the [C++ crash course](https://github.com/cse481wi18/cse481wi18/wiki/Cpp-crash-course) to help with this week's labs.
-Labs 27-29 and Labs 30-33 can be done semi-concurrently. However, they both require the use of RViz and Gazebo.
-
-- [[Lab 27: Our first cpp package]] (both)
-- [[Lab 28: AR tags]] (Fetch)
-- [[Lab 29: Week 7 Assignment tips]] (Fetch)
-- [[Lab 30: Introduction to point cloud processing]] (Fetch)
-- [[Lab 31: Planar segmentation]] (Fetch)
-- [[Lab 32: Euclidean clustering]] (Fetch)
-- [[Lab 33: Fitting bounding boxes]] (Fetch)
 
 ### Kuri
 Labs 27b-29b and Labs 30b-33b can be done semi-concurrently.

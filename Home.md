@@ -2,8 +2,6 @@ Welcome to the wiki for the Robot Picker projects with the Fetch Mobile Manipula
 
 * [[CSE 481 C: Robotics Capstone, Spring 2022]]
 * [[TECHIN 517: Robotics Lab II, Spring 2022]]
-* [[AURMR: Amazon-UW Robot Manipulation Research, Undergraduate and M.Sc. students]]
-
 
 ***
 

@@ -263,7 +263,7 @@ int main(int argc, char** argv) {
   ...
   ros::Publisher crop_pub =
       nh.advertise<sensor_msgs::PointCloud2>("cropped_cloud", 1, true);
-  Cropper cropper(crop_pub);
+  perception::Cropper cropper(crop_pub);
   ...
 }
 ```

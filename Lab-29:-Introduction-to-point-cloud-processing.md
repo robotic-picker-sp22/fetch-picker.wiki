@@ -151,9 +151,10 @@ target_link_libraries(perception_point_cloud_demo
 )
 ```
 
-Run your demo, remapping `cloud_in` to `mock_point_cloud`.
+Run your demo, remapping `cloud_in` to `mock_point_cloud` Run `publish_saved_cloud.py` and `point_cloud_demo` in separate tabs.
 ```
 > catkin build
+> python publish_saved_cloud.py ~/data/shelf.bag
 > rosrun perception point_cloud_demo cloud_in:=mock_point_cloud
 /point_cloud_demo Callback:15: Got point cloud
 /point_cloud_demo Callback:15: Got point cloud

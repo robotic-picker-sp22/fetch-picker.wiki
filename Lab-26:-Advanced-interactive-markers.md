@@ -177,6 +177,12 @@ include_directories(
 )
 ```
 
+Update the `package.xml` file in the `applications/` subdirectory to contain the following:
+```
+<build_depend>moveit_msgs</build_depend>
+<exec_depend>moveit_msgs</exec_depend>
+```
+
 Then run `catkin build` and you will be able to run moveit on fetch. Make sure that you can control the robot to perform a pick up in simulation with the blue cube, before trying it on the real robot.
 
 The robot's wireless connection is very slow for some reason.

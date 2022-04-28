@@ -209,7 +209,7 @@ Add this code to your repository in `applications/scripts/lab26_obstacles.py`. R
 Mark it as executable and push it to Github.
 
 ```py
-#! /usr/bin/env python
+#! /usr/bin/env python3
 
 from moveit_python import PlanningSceneInterface
 import robot_api

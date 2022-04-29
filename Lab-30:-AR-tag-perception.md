@@ -23,10 +23,6 @@ Next, run the hallucinator you wrote in Lab 28 and check RViz to see your point 
 We will use the ar_track_alvar package to track AR tags. 
 We have already printed out some tags for you to use.
 
-## Install
-The `ar_track_alvar` package has not been installed on the course computers.
-Run `git clone https://github.com/machinekoder/ar_track_alvar.git -b noetic-devel` in the `fetch-picker` repository.
-
 ## Configure for the Fetch
 Read the documentation for [ar_track_alvar](http://wiki.ros.org/ar_track_alvar).
 Section 4.1 explains that you can detect markers by running the `individualMarkers` node.

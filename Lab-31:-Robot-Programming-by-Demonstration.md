@@ -12,7 +12,7 @@ You should be able to use your PbD system to develop your final projects, so you
 
 # Example workflow
 ## Creating an action
-1. The robot starts at the table. The table has an object with a tag on it, and a tag near the edge.
+1. The robot starts at the shelf. The shelf has an object with a tag on it, and a tag near the edge.
 1. The user presses the "Create program" button on an interface.
 1. The robot's arm relaxes.
 1. The user moves the arm to a pre-grasp pose and presses a "Save pose" button.
@@ -80,7 +80,7 @@ So, you will need to chain the transformations together and invert some of the m
 You will want to test your system in simulation first, because otherwise the robot will be too busy.
 
 ## Perception
-You should save a few point clouds of the table with AR tags on it and hallucinate them in simulation as explained in the previous labs.
+You should save a few point clouds of the shelf with AR tags on it and hallucinate them in simulation as explained in the previous labs.
 
 ## Moving the arm
 In your system, users should physically move the robot's arm.

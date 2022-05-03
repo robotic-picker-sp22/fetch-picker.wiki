@@ -184,14 +184,15 @@ First, make sure to visualize the cropped point cloud corresponding to the bin o
 By viewing only this point cloud in RViz, you can see what input you are giving to the Euclidean clustering algorithm:
 ![image](https://cloud.githubusercontent.com/assets/1175286/25832474/9c979b4e-341f-11e7-8933-270363d66cf8.png)
 
-Now, let's draw boxes around each of the objects.
-Implement the following function:
+First implement the following function:
 ```cpp
 void GetAxisAlignedBoundingBox(pcl::PointCloud<pcl::PointXYZRGB>::Ptr cloud,
                                geometry_msgs::Pose* pose,
                                geometry_msgs::Vector3* dimensions)
 ```
 This function should update the pose and dimensions of the bounding box.
+
+Now, let's draw boxes around each of the objects.
 
 ```cpp
 for (size_t i = 0; i < object_indices.size(); ++i) {

@@ -331,7 +331,7 @@ Add `include/perception/feature_extraction.h":
 #include "perception_msgs/ObjectFeatures.h"
 
 namespace perception {
-void ExtractSizeFeatures(const Object& object,
+void ExtractSizeFeatures(const perception::Object& object,
                          perception_msgs::ObjectFeatures* features);
 }  // namespace perception
 
@@ -348,7 +348,7 @@ Now implement `ExtractSizeFeatures` in `src/feature_extraction.cpp`:
 #include "perception_msgs/ObjectFeatures.h"
 
 namespace perception {
-void ExtractSizeFeatures(const Object& object,
+void ExtractSizeFeatures(const perception::Object& object,
                          perception_msgs::ObjectFeatures* features) {
   // "x" dimension is always the smallest of x and y to account for rotations.
   // z always points up.
@@ -739,8 +739,8 @@ Create a third feature extraction function called `ExtractFeatures`:
 ```
 void ExtractFeatures(const Object& object,
                      perception_msgs::ObjectFeatures* features) {
-  ExtractSizeFeatures(object, features);
-  ExtractColorFeatures(object, features);
+  perception::ExtractSizeFeatures(object, features);
+  perception::ExtractColorFeatures(object, features);
 }
 ```
 

@@ -60,8 +60,6 @@ void Segmenter::Callback(const sensor_msgs::PointCloud2& msg) {
   PointCloudC::Ptr cloud(new PointCloudC());
   pcl::fromROSMsg(msg, *cloud);
 
-  pcl::PointIndices::Ptr table_inliers(new pcl::PointIndices());
-  SegmentSurface(cloud, table_inliers);
 }
 }  // namespace perception
 ```
@@ -77,9 +75,9 @@ Edit your `point_cloud_demo.cpp` to use the segmenter:
 int main(int argc, char** argv) {
   ros::init(argc, argv, "point_cloud_demo");
   ros::NodeHandle nh;
-  ros::Publisher table_pub =
-      nh.advertise<sensor_msgs::PointCloud2>("table_cloud", 1, true);
-  perception::Segmenter segmenter(table_pub);
+  ros::Publisher segment_pub =
+      nh.advertise<sensor_msgs::PointCloud2>("segment_cloud", 1, true);
+  perception::Segmenter segmenter(segment_pub);
   ros::Subscriber sub =
       nh.subscribe("cloud_in", 1, &perception::Segmenter::Callback, &segmenter);
   ros::spin();
@@ -124,9 +122,11 @@ extract.filter(*subset_cloud);
 
 # Crop the scene
 Reinstate the smart cropper from Lab 30 so that we are working with a much smaller point cloud corresponding to one of the bins on the shelf:
-The point cloud should look something like the following:
 
+<!--
+The point cloud should look something like the following:
 ![image](https://cloud.githubusercontent.com/assets/1175286/25830838/b2ab228a-3414-11e7-8522-31a183402eb6.png)
+-->
 
 # Add object segmentation function
 Add this function to `segmentation.h` and `segmentation.cpp`.
@@ -246,6 +246,7 @@ Euclidean clustering works only if there is a gap in between the objects (as spe
 If there is no gap between objects (e.g., two books placed next to each other in a shelf), then you may need to use a more advanced clustering algorithm. Next you will implement two other clustering algorithms and compare them to Euclidean clustering: 
 * [Region-growing segmentation](http://pointclouds.org/documentation/tutorials/region_growing_segmentation.php#region-growing-segmentation)
 * [Color-based region-growing segmentation](http://pointclouds.org/documentation/tutorials/region_growing_rgb_segmentation.php#region-growing-rgb-segmentation) 
+
 Both of these clustering algorithms work similarly to Euclidean clustering.
 However, they also give you the option to specify thresholds on the smoothness of the normals or on the average color.
 For example, the color-based region-growing segmentation can be used to segment two differently-colored books placed against each other.

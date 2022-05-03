@@ -131,7 +131,7 @@ void Segmenter::Callback(const sensor_msgs::PointCloud2& msg) {
   pcl::removeNaNFromPointCloud(*cloud_unfiltered, *cloud, index);
 
   std::vector<Object> objects;
-  SegmentBinObjects(cloud, &objects);
+  SegmentObjects(cloud, &objects);
 
   for (size_t i = 0; i < objects.size(); ++i) {
     const Object& object = objects[i];
@@ -146,6 +146,7 @@ void Segmenter::Callback(const sensor_msgs::PointCloud2& msg) {
     object_marker.scale = object.dimensions;
     object_marker.color.g = 1;
     object_marker.color.a = 0.3;
+    ros::Publisher marker_pub_;
     marker_pub_.publish(object_marker);
   }
 }

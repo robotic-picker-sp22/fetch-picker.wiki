@@ -51,7 +51,7 @@ typedef pcl::PointXYZRGB PointC;
 typedef pcl::PointCloud<pcl::PointXYZRGB> PointCloudC;
 
 namespace perception {
-void SegmentBin(PointCloudC::Ptr cloud, pcl::PointIndices::Ptr indices) {
+void SegmentBin(PointCloudC::Ptr cloud, std::vector<pcl::PointIndices>* indices) {
 }
 
 Segmenter::Segmenter(const ros::Publisher& surface_points_pub)
@@ -137,7 +137,7 @@ It also gives you more flexibility, since it's always possible to reify the poin
 
 ```cpp
 void SegmentBinObjects(pcl::PointCloud<pcl::PointXYZRGB>::Ptr cloud,
-                           std::vector<pcl::PointIndices>* object_indices);
+                           std::vector<pcl::PointIndices>* indices);
 ```
 
 Now, in `SegmentBinObjects`, you can implement the clustering:
@@ -155,19 +155,19 @@ euclid.setInputCloud(cloud);
 euclid.setClusterTolerance(cluster_tolerance);
 euclid.setMinClusterSize(min_cluster_size);
 euclid.setMaxClusterSize(max_cluster_size);
-euclid.extract(*object_indices);
+euclid.extract(*indices);
 
 // Find the size of the smallest and the largest object,
 // where size = number of points in the cluster
 size_t min_size = std::numeric_limits<size_t>::max();
 size_t max_size = std::numeric_limits<size_t>::min();
-for (size_t i = 0; i < object_indices->size(); ++i) {
+for (size_t i = 0; i < indices->size(); ++i) {
   // TODO: implement this
   size_t cluster_size = ???;
 }
 
 ROS_INFO("Found %ld objects, min size: %ld, max size: %ld",
-         object_indices->size(), min_size, max_size);
+         indices->size(), min_size, max_size);
 ```
 
 In the for loop, implement some code to figure out how many points are in the smallest cluster and how many points are in the largest cluster.

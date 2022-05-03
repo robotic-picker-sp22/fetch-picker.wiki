@@ -370,14 +370,14 @@ Now, you should be able to run your feature extractor.
 Make sure that same parameters are loaded as for your point cloud demo (e.g., by running `point_cloud_demo.launch` first).
 ```
 cd ~/data/objects
-rosrun perception extract_features blue_cup.bag blue_cup
+rosrun perception extract_features pillow.bag pillow
 ```
 
-A file called `blue_cup_label.bag` should appear in the directory.
+A file called `pillow_label.bag` should appear in the directory.
 You can inspect the features by subscribing to the `object_features` topic and playing the bag file:
 ```
 rostopic echo object_features
-rosbag play blue_cup_label.bag
+rosbag play pillow_label.bag
 ```
 
 If everything is working, then go ahead and extract features for all of the objects.
@@ -694,16 +694,16 @@ void ExtractColorFeatures(const Object& object,
 
 Now replace `ExtractSizeFeatures` with `ExtractColorFeatures` in `src/extract_features_main.cpp` and `src/segmentation.cpp`.
 
-Test out your feature extraction on the blue cup:
+Test out your feature extraction on the pillow:
 ```
-rosrun perception extract_features blue_cup.bag blue_cup
+rosrun perception extract_features pillow.bag pillow
 rostopic echo object_features
-rosbag play blue_cup_label.bag
+rosbag play pillow_label.bag
 ```
 
-Here is what we get for the blue cup:
+Here is what we get for the pillow:
 ```
-object_name: blue_cup
+object_name: pillow
 names: []
 values: [0.0, 0.0004371584699453552, 0.006557377049180328, 0.01377049180327869, 0.0004371584699453552, 0.0, 0.0, 0.0, 0.002622950819672131, 0.09595628415300546, 0.0, 0.0, 0.0, 0.0, 0.0004371584699453552, 0.0, 0.0, 0.0, 0.0, 0.0002185792349726776, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0008743169398907104, 0.0, 0.0, 0.0002185792349726776, 0.0002185792349726776, 0.002622950819672131, 0.048743169398907105, 0.3770491803278688, 0.0, 0.0, 0.0, 0.0006557377049180328, 0.005027322404371585, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0002185792349726776, 0.0008743169398907104, 0.0013114754098360656, 0.006557377049180328, 0.0015300546448087432, 0.0, 0.0024043715846994535, 0.0004371584699453552, 0.0030601092896174863, 0.009617486338797814, 0.0, 0.0, 0.0, 0.0, 0.0002185792349726776, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0002185792349726776, 0.0, 0.0, 0.0008743169398907104, 0.0006557377049180328, 0.005027322404371585, 0.0028415300546448087, 0.0, 0.0, 0.0017486338797814208, 0.0015300546448087432, 0.004371584699453552, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0004371584699453552, 0.0, 0.0, 0.0, 0.0, 0.0006557377049180328, 0.008961748633879782, 0.004153005464480874, 0.004808743169398907, 0.0, 0.0, 0.0, 0.003715846994535519, 0.3779234972677596]
 ```
@@ -787,13 +787,10 @@ vim extract_features.sh
 
 rm -rf combined_labels
 mkdir combined_labels
-rosrun perception extract_features blue_cup.bag blue_cup
-rosrun perception extract_features expo.bag expo
-rosrun perception extract_features galaxy_nexus.bag galaxy_nexus
-rosrun perception extract_features orange_dog_toy.bag orange_dog_toy
-rosrun perception extract_features red_cup.bag red_cup
-rosrun perception extract_features turtle.bag turtle
-rosrun perception extract_features yellow_dog_toy.bag yellow_dog_toy
+rosrun perception extract_features pillow.bag pillow
+rosrun perception extract_features gloves.bag gloves
+rosrun perception extract_features pills.bag pills
+...
 mv *_label.bag combined_labels
 ```
 

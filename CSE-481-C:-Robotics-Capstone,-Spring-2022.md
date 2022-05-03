@@ -48,11 +48,9 @@ If you are not familiar with C++, consider reading through the [C++ crash course
 - [[Lab 31: Robot Programming by Demonstration]]
 
 ## Week 6
-- [[Lab 32: Point cloud segmentation]]
-- [[Lab 33: Euclidean clustering]]
-- [[Lab 34: Fitting bounding boxes]]
-- [[Lab 35: Object Recognition]]
-
+- [[Lab 32: Point cloud segmentation via clustering]]
+- [[Lab 33: Fitting bounding boxes]]
+- [[Lab 34: Object Recognition]]
 
 ## Bonus tutorials
 Please let the course staff know if there's a tutorial you'd like to see! More will be posted as they become relevant.

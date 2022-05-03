@@ -27,11 +27,11 @@ namespace perception {
 
 class Segmenter {
  public:
-  Segmenter(const ros::Publisher& surface_points_pub);
+  Segmenter(const ros::Publisher& points_pub);
   void Callback(const sensor_msgs::PointCloud2& msg);
 
  private:
-  ros::Publisher surface_points_pub_;
+  ros::Publisher points_pub_;
 };
 }  // namespace perception
 ```
@@ -54,8 +54,8 @@ namespace perception {
 void SegmentBinObjects(PointCloudC::Ptr cloud, std::vector<pcl::PointIndices>* indices) {
 }
 
-Segmenter::Segmenter(const ros::Publisher& surface_points_pub)
-    : surface_points_pub_(surface_points_pub) {}
+Segmenter::Segmenter(const ros::Publisher& points_pub)
+    : points_pub_(points_pub) {}
 
 void Segmenter::Callback(const sensor_msgs::PointCloud2& msg) {
   PointCloudC::Ptr cloud(new PointCloudC());
@@ -99,7 +99,7 @@ Some PCL algorithms make use of `PointIndices`, while others don't.
 ```cpp
 PointCloudC::Ptr cloud(new PointCloudC);
 pcl::PointIndices indices;
-for (size_t i=0; i<indices.indices.size(); ++i) {
+for (size_t i=0; i<indices.indices->size(); ++i) {
   int index = indices.indices[i];
   const PointC& pt = cloud->points[index];
 }
@@ -197,6 +197,9 @@ This function should update the pose and dimensions of the bounding box.
 Now, let's draw boxes around each of the objects.
 
 ```cpp
+#include "visualization_msgs/Marker.h"
+#include <pcl/common/common.h>
+...
 for (size_t i = 0; i < object_indices.size(); ++i) {
   // Reify indices into a point cloud of the object.
   pcl::PointIndices::Ptr indices(new pcl::PointIndices);

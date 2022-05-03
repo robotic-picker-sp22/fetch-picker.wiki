@@ -123,6 +123,8 @@ void SegmentObjects(PointCloudC::Ptr cloud,
 
 Your callback in `segmentation.cpp` should reduce to this:
 ```cpp
+#include <pcl/filters/filter.h>
+...
 void Segmenter::Callback(const sensor_msgs::PointCloud2& msg) {
   PointCloudC::Ptr cloud_unfiltered(new PointCloudC());
   pcl::fromROSMsg(msg, *cloud_unfiltered);

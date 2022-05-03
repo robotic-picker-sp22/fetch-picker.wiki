@@ -50,7 +50,7 @@ typedef pcl::PointXYZRGB PointC;
 typedef pcl::PointCloud<pcl::PointXYZRGB> PointCloudC;
 
 namespace perception {
-void SegmentSurface(PointCloudC::Ptr cloud, pcl::PointIndices::Ptr indices) {
+void SegmentBin(PointCloudC::Ptr cloud, pcl::PointIndices::Ptr indices) {
 }
 
 Segmenter::Segmenter(const ros::Publisher& surface_points_pub)
@@ -139,7 +139,7 @@ void SegmentBinObjects(pcl::PointCloud<pcl::PointXYZRGB>::Ptr cloud,
                            std::vector<pcl::PointIndices>* object_indices);
 ```
 
-Now, in `SegmentSurfaceObjects`, you can implement the clustering:
+Now, in `SegmentBinObjects`, you can implement the clustering:
 
 ```cpp
 double cluster_tolerance;
@@ -224,9 +224,9 @@ You can auto-delete them by setting the `lifetime` field on the marker, or you c
 
 As you adjust the minimum cluster size, you can look at the output of your node to see what the smallest cluster size is:
 ```
-/point_cloud_demo SegmentSurfaceObjects:102: Found 10 objects, min size: 11, max size: 5306
+/point_cloud_demo SegmentBinObjects:102: Found 10 objects, min size: 11, max size: 5306
 # Adjusted ec_min_cluster_size to 20
-/point_cloud_demo SegmentSurfaceObjects:102: Found 7 objects, min size: 27, max size: 5306
+/point_cloud_demo SegmentBinObjects:102: Found 7 objects, min size: 27, max size: 5306
 ```
 
 If you have objects that are close together, you can experiment with adjusting the `ec_cluster_tolerance` param:

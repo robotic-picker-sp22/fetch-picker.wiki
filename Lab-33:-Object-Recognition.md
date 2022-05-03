@@ -732,7 +732,7 @@ roslaunch perception point_cloud_demo.launch data_dir:=/home/jstn/data/objects/c
 
 ![image](https://cloud.githubusercontent.com/assets/1175286/26272314/b8912bc8-3cc9-11e7-9849-ae9784ee85a5.png)
 
-Better, but it still confuses the blue cup with the expo marker.
+In the example above it confuses the blue cup with the expo marker.
 It's true that both the cup and the expo marker are mostly blue and have a light color on them.
 
 Let's make a final refinement and use both size and color features.

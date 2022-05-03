@@ -51,7 +51,7 @@ typedef pcl::PointXYZRGB PointC;
 typedef pcl::PointCloud<pcl::PointXYZRGB> PointCloudC;
 
 namespace perception {
-void SegmentBin(PointCloudC::Ptr cloud, std::vector<pcl::PointIndices>* indices) {
+void SegmentBinObjects(PointCloudC::Ptr cloud, std::vector<pcl::PointIndices>* indices) {
 }
 
 Segmenter::Segmenter(const ros::Publisher& surface_points_pub)

@@ -346,6 +346,7 @@ Now implement `ExtractSizeFeatures` in `src/feature_extraction.cpp`:
 
 #include "perception/object.h"
 #include "perception_msgs/ObjectFeatures.h"
+#include "ros/ros.h"
 
 namespace perception {
 void ExtractSizeFeatures(const perception::Object& object,

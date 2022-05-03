@@ -19,6 +19,7 @@ Add a `perception_segmentation` library to your `CMakeLists.txt` as we did in th
 #include "pcl/point_types.h"
 #include "ros/ros.h"
 #include "sensor_msgs/PointCloud2.h"
+#include "pcl/segmentation/extract_clusters.h"
 
 namespace perception {
 

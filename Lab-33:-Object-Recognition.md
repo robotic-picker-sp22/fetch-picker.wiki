@@ -382,12 +382,10 @@ rosbag play pillow_label.bag
 
 If everything is working, then go ahead and extract features for all of the objects.
 ```
-rosrun perception extract_features expo.bag expo
-rosrun perception extract_features galaxy_nexus.bag galaxy_nexus
-rosrun perception extract_features orange_dog_toy.bag orange_dog_toy
-rosrun perception extract_features red_cup.bag red_cup
-rosrun perception extract_features turtle.bag turtle
-rosrun perception extract_features yellow_dog_toy.bag yellow_dog_toy
+rosrun perception extract_features pillow.bag pillow
+rosrun perception extract_features gloves.bag gloves
+rosrun perception extract_features pills.bag pills
+...
 ```
 
 # Step 4: Match features

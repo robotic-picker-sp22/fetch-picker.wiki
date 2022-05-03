@@ -100,10 +100,10 @@ Now add the new function to `segmentation.h`
 ```cpp
 #include "perception/object.h"
 
-// Does a complete tabletop segmentation pipeline.
+// Does a complete bin segmentation pipeline.
 //
 // Args:
-//  cloud: The point cloud with the surface and the objects above it.
+//  cloud: The point cloud with the bin and the objects in it.
 //  objects: The output objects.
 void SegmentObjects(pcl::PointCloud<pcl::PointXYZRGB>::Ptr cloud,
                           std::vector<Object>* objects);

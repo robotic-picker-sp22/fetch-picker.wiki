@@ -211,9 +211,9 @@ catkin_package(
 We will create a tool that takes in one of the point clouds and the name of the object, and saves an ObjectFeatures to a rosbag:
 ```
 Sample usage:
-> rosrun perception extract_features blue_cup.bag blue_cup
+> rosrun perception extract_features pillow.bag pillow
 > ls
-> blue_cup.bag blue_cup_label.bag
+> pillow.bag pillow_label.bag
 ```
 
 The tool will populate the ObjectFeatures message with the name of the object as well as the features of the object.

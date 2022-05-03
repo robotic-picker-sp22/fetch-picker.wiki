@@ -754,7 +754,7 @@ Machine learning is the process of automatically tuning the weight based on a da
 void ExtractSizeFeatures(const Object& object,
                          perception_msgs::ObjectFeatures* features) {
   double weight;
-  ros::param::param("size_weight", weight, 2.0);
+  ros::param("size_weight", weight, 2.0);
   // "x" dimension is always the smallest of x and y to account for rotations.
   // z always points up.
   features->names.push_back("box_dim_x");

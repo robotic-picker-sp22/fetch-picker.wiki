@@ -534,6 +534,7 @@ Now we will update the point cloud demo to create a recognizer and pass it into 
 
 #include "perception/object_recognizer.h"
 #include "perception_msgs/ObjectFeatures.h"
+#include "ros/ros.h"
 
 ...
 

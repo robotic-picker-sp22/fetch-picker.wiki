@@ -4,7 +4,7 @@ We will first use the [Euclidean Clustering](http://pointclouds.org/documentatio
 Euclidean clustering essentially groups points that are close together.
 You must set a "closeness" threshold, such that points within this threshold are considered to be part of the same cluster.
 Another useful feature is that you can set a minimum and a maximum number of points that a cluster can contain.
-This helps to filter out noise (isolated single points) or larger surfaces.
+This helps to filter out noise (isolated single points).
 
 We will be implementing our segmentation algorithms in `segmentation.cpp` and `segmentation.h`.
 
@@ -93,7 +93,6 @@ Pause here and make sure that your code compiles.
 
 A new data structure we are using is [`PointIndices`](http://docs.pointclouds.org/1.7.1/structpcl_1_1_point_indices.html).
 `PointIndices` are used to represent a subset of a point cloud, using a list of indices in the `PointCloud`'s `points` field.
-In the case of planar segmentation, the indices represent the points of the cloud corresponding to the planar surface.
 Some PCL algorithms make use of `PointIndices`, while others don't.
 `PointIndices` is a wrapper around a `std::vector<int>`, which you can get using the `indices` field, like so:
 ```cpp
@@ -253,7 +252,6 @@ There might not be one parameter setting that correctly separates different obje
 
 As you work on your projects, you should think about what perception challenges you have.
 Although the segmentation pipeline presented in this lab could be useful, you may also need to make tweaks or design your own algorithm.
-For example, if you know that "floating" objects are unlikely, you can merge a "floating" cluster with the nearest cluster that reaches the surface level.
 
 # Color and geometry-based clustering
 Euclidean clustering works only if there is a gap in between the objects (as specified by `ec_cluster_tolerance`).

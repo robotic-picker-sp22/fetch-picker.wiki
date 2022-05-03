@@ -186,6 +186,8 @@ By viewing only this point cloud in RViz, you can see what input you are giving 
 
 First implement the following function:
 ```cpp
+#include "geometry_msgs/Pose.h"
+...
 void GetAxisAlignedBoundingBox(pcl::PointCloud<pcl::PointXYZRGB>::Ptr cloud,
                                geometry_msgs::Pose* pose,
                                geometry_msgs::Vector3* dimensions)

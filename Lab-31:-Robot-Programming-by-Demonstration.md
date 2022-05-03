@@ -12,16 +12,16 @@ You should be able to use your PbD system to develop your final projects, so you
 
 # Example workflow
 ## Creating an action
-1. The robot starts at the shelf. The shelf has an object with a tag on it, and a tag near the edge.
+(Note: This example assumes that the shelf has a tag attached to it and another tag attached to the object. The test cases at the end of this lab only contain a tag attached to the shelf.)
 1. The user presses the "Create program" button on an interface.
 1. The robot's arm relaxes.
 1. The user moves the arm to a pre-grasp pose and presses a "Save pose" button.
 1. The interface asks if the pose should be relative to the base frame or to a tag.
-1. The user says it should be relative to tag 1.
+1. The user says it should be relative to tag 1 (attached to object).
 1. The user presses the "Open gripper" button.
 1. The user saves another pose with the gripper in the grasp pose and saves it relative to the tag 1.
 1. The user presses the "Close gripper" button.
-1. The user saves another pose at the dropoff location and saves it relative to tag 2.
+1. The user saves another pose at the dropoff location and saves it relative to tag 2 (attached to shelf).
 1. The user presses "Open gripper."
 1. The user moves the arm to a final resting position and saves a pose relative to the base frame.
 1. The user presses the "Save program" button, and the program is saved to a file. You will need to create a data structure to represent the program.

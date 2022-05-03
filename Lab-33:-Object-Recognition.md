@@ -723,7 +723,7 @@ mv *_label.bag color_labels
 
 Now run your recognizer on this new data directory:
 ```
-roslaunch perception point_cloud_demo.launch data_dir:=/home/jstn/data/objects/color_labels/
+roslaunch perception point_cloud_demo.launch data_dir:=/home/teamN/data/objects/color_labels/
 ```
 
 ![image](https://cloud.githubusercontent.com/assets/1175286/26272314/b8912bc8-3cc9-11e7-9849-ae9784ee85a5.png)
@@ -795,7 +795,7 @@ Now you can run the following steps:
 cd ~/data/objects
 rosparam set size_weight 2
 ./extract_features.sh
-roslaunch perception point_cloud_demo.launch data_dir:=/home/jstn/data/objects/combined_labels/
+roslaunch perception point_cloud_demo.launch data_dir:=/home/teamN/data/objects/combined_labels/
 ```
 
 You will notice that with a low weight for the size features, the system is still confusing the blue cup for the expo marker.

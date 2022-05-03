@@ -30,46 +30,26 @@ In that case, it may be better to represent a color as a distribution over the 5
 To recognize objects, we will first label a dataset of objects and extract features from them.
 Then, in a new scene, we will extract the same features from the objects in the scene and see which of the labeled objects matches the most closely.
 
-# Step 1: Download the dataset
-First, we need to gather a dataset of objects that we can label.
-To do this, we placed a set of objects on a table by itself and recorded a point cloud using the `save_cloud` utility.
-We also created a test scene with all of the objects on the table (objects.bag):
+# Step 1: Gather the dataset
+First, we need to gather data of objects that we can label.
+To do this, we place a set of objects on the shelf by itself and record a point cloud using the `save_cloud` utility.
+Also create a test scene with all of the objects on the shelf (objects.bag):
 ![image](https://cloud.githubusercontent.com/assets/1175286/26232097/70e7c42e-3c08-11e7-89d2-ec0bea2343b5.png)
 
+<!-- Vinitha, maybe we can create similar datasets with our objects on the shelf?
 - [Download the dataset](https://drive.google.com/open?id=0B77PnOCaAq8sUHVSVUpyQ0lBRW8)
 - Extract the zip file `unzip objects.zip`
+-->
 
 # Step 2: Refactor the segmentation pipeline
 In this step, we will refactor the segmentation pipeline so that it can be more easily reused.
 
-## Replace simple_grasping with our code
-We have modified the `simple_grasping` code from Lab 33 so that it only fits boxes to objects, not cylinders.
-This speeds it up and simplifies the output.
-The modified code is in `box_fitter.cpp` and `box_fitter.h`, which you can get from the course repository.
-`extractShape` has been renamed to `FitBox`.
-
-Update your code so that it uses `FitBox` instead of `simple_grasping::extractShape`.
-Then, make some more edits:
-- Fit a bounding box using `FitBox` around each of the objects.
-- Remove the code that visualizes the table. We have plenty of ways to debug the table extraction now.
-- Make sure that your segmenter is getting a cropped point cloud from the cropper.
-
-Instructions for CMakeLists.txt and package.xml
-- For some reason, you should not delete `simple_grasping` from your CMakeLists.txt or package.xml. At least, when we tried, we would get the error: `ERROR: qhull was unable to compute a convex hull` unless we continued to link with `simple_grasping`. You only need to leave simple_grasping in your CMakeLists.txt and package.xml, but you can delete all uses of it from your code.
-- However, you will need to link the perception_segmentation library with perception_box_fitter.
-
 ## Tune parameters for objects.bag
-Run the segmentation pipeline on objects.bag.
-We found that for the scene `objects.bag`, the following parameters worked well:
+Run the segmentation pipeline on objects.bag and tune parameters of cropping and segmentation as needed; e.g., 
 ```
 rosparam set ec_cluster_tolerance 0.03
 rosparam set ec_min_cluster_size 700
 rosparam set ec_max_cluster_size 7500
-rosparam set distance_above_plane 0.01
-rosparam set crop_min_x -0.5
-rosparam set crop_max_z 1.5
-rosparam set crop_max_x 1.05
-rosparam set crop_min_z 0.7
 ```
 
 It can be helpful to store these values in a launch file, since parameters are forgotten every time the ROS Master shuts down:
@@ -78,25 +58,13 @@ It can be helpful to store these values in a launch file, since parameters are f
   <param name="ec_cluster_tolerance" value="0.03" />
   <param name="ec_min_cluster_size" value="700" />
   <param name="ec_max_cluster_size" value="7500" />
-  <param name="distance_above_plane" value="0.01" />
-  <param name="crop_min_x" value="-0.5" />
-  <param name="crop_max_z" value="1.5" />
-  <param name="crop_max_x" value="1.05" />
-  <param name="crop_min_z" value="0.7" />
   <node pkg="perception" type="point_cloud_demo" name="point_cloud_demo" output="screen">
     <remap from="cloud_in" to="mock_point_cloud" />
   </node>
 </launch>
 ```
 
-Here is what our segmentation output looks like for `objects.bag`:
-![image](https://cloud.githubusercontent.com/assets/1175286/26231825/8e99bbc8-3c06-11e7-9c9d-eb9973990c59.png)
-
-Since we tuned the parameters to work with all of the objects on the table, we should be able to extract a single object placed on a table.
-Test out all of the different objects (`blue_cup.bag`, etc.) and make sure that the segmenter is segmenting each object correctly.
-In particular, check that the cups are detected as a single object:
-
-![image](https://cloud.githubusercontent.com/assets/1175286/26231910/222852f0-3c07-11e7-8f9c-256b1ee62b86.png)
+Test out all of the different objects (`yard_cloves.bag`, etc.) and make sure that the segmenter is segmenting each object correctly.
 
 ## Refactor the segmentation code
 At this point, the segmenter callback takes in a point cloud and figures out the object point clouds and poses.
@@ -137,17 +105,17 @@ Now add the new function to `segmentation.h`
 // Args:
 //  cloud: The point cloud with the surface and the objects above it.
 //  objects: The output objects.
-void SegmentTabletopScene(pcl::PointCloud<pcl::PointXYZRGB>::Ptr cloud,
+void SegmentObjects(pcl::PointCloud<pcl::PointXYZRGB>::Ptr cloud,
                           std::vector<Object>* objects);
 ```
 
-Implement `SegmentTabletopScene` by copying most of your code from the Segmenter callback.
+Implement `SegmentObjects` by copying most of your code from the Segmenter callback.
 Then, delete the visualization code.
 
 ```cpp
 #include "perception/object.h"
 
-void SegmentTabletopScene(PointCloudC::Ptr cloud,
+void SegmentObjects(PointCloudC::Ptr cloud,
                           std::vector<Object>* objects) {
   // Same as callback, but with visualization code removed.
 }
@@ -201,7 +169,7 @@ Usually, in ROS, whenever we want to create a message, we do so in a package tha
 This enables other packages to use our ObjectFeatures message without having to compile the entire `perception` package.
 
 ```
-cd cse481c
+cd fetch-picker
 catkin create pkg perception_msgs --catkin-deps message_generation message_runtime
 ```
 
@@ -349,7 +317,7 @@ int main(int argc, char** argv) {
 Now, we will implement the feature extraction itself.
 We will start by just implementing the size features.
 A rectangular object may be rotated and have its x and y values flipped, so instead of storing the x, y, and z dimensions of the bounding box directly, we will define the "box_size_x" feature to be the smaller of the x and y dimensions, while "box_size_y" feature is the larger of the two.
-The "box_size_z" feature will just be the z dimension of the object's bounding box.
+The "box_size_z" feature wfill just be the z dimension of the object's bounding box.
 
 Add `include/perception/feature_extraction.h":
 ```cpp

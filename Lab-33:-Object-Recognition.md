@@ -561,8 +561,7 @@ You will need to update `segmentation.cpp` and `segmentation.h` to take in the o
 
 ...
 
-  Segmenter(const ros::Publisher& surface_points_pub,
-            const ros::Publisher& above_surface_pub,
+  Segmenter(const ros::Publisher& points_pub,
             const ros::Publisher& marker_pub,
             const ObjectRecognizer& recognizer);
 
@@ -580,12 +579,10 @@ In your segmenter, call the object recognizer for each object and show a text ma
 #include <sstream>
 #include "perception/object_recognizer.h"
 
-Segmenter::Segmenter(const ros::Publisher& surface_points_pub,
-                     const ros::Publisher& above_surface_pub,
+Segmenter::Segmenter(const ros::Publisher& points_pub,
                      const ros::Publisher& marker_pub,
                      const ObjectRecognizer& recognizer)
-    : surface_points_pub_(surface_points_pub),
-      above_surface_pub_(above_surface_pub),
+    : points_pub_(points_pub),
       marker_pub_(marker_pub),
       recognizer_(recognizer) {}
 
@@ -596,7 +593,7 @@ Segmenter::Segmenter(const ros::Publisher& surface_points_pub,
     // std::string name;
     // double confidence;
     // TODO: recognize the object with the recognizer_. /////////////////////////////
-    confidence = round(1000 * confidence) / 1000;
+    double confidence = round(1000 * confidence) / 1000;
 
     std::stringstream ss;
     ss << name << " (" << confidence << ")";

@@ -5,7 +5,7 @@ Install `simple_grasping` if you don't already have it:
 ```
 sudo apt-get install ros-noetic-simple-grasping
 ```
-However, you will see this command does not work. Then we need to install it from the source:
+However, you will see this command does not work because of the ROS Noetic version. Then we need to install it from the source:
 ```
 cd ~/catkin_ws/src/fetch-picker
 git clone --recurse-submodules -j8 https://github.com/mikeferguson/simple_grasping.git 

@@ -131,7 +131,7 @@ void Segmenter::Callback(const sensor_msgs::PointCloud2& msg) {
   pcl::removeNaNFromPointCloud(*cloud_unfiltered, *cloud, index);
 
   std::vector<Object> objects;
-  SegmentTabletopScene(cloud, &objects);
+  SegmentBinObjects(cloud, &objects);
 
   for (size_t i = 0; i < objects.size(); ++i) {
     const Object& object = objects[i];

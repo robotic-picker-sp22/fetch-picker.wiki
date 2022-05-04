@@ -21,8 +21,8 @@ Follow these instructions to download the pre-generated IKFast plugin and build 
 mkdir ~/local
 cd ~/local
 git clone git@github.com:fetchrobotics/fetch_ros.git
-cp -r fetch_ros/fetch_ikfast_plugin ~/catkin_ws/src/cse481c/
-cd ~/catkin_ws/src/cse481c
+cp -r fetch_ros/fetch_ikfast_plugin ~/catkin_ws/src/fetch-picker/
+cd ~/catkin_ws/src/fetch-picker
 catkin build fetch_ikfast_plugin
 ```
 
@@ -32,9 +32,9 @@ To do this, we will create modified versions of the MoveIt launch files.
 
 ```
 source ~/.bashrc
-mkdir ~/catkin_ws/src/cse481c/robot_api/launch
-mkdir ~/catkin_ws/src/cse481c/robot_api/config
-cd ~/catkin_ws/src/cse481c/robot_api
+mkdir ~/catkin_ws/src/fetch-picker/robot_api/launch
+mkdir ~/catkin_ws/src/fetch-picker/robot_api/config
+cd ~/catkin_ws/src/fetch-picker/robot_api
 roscp fetch_moveit_config move_group.launch launch
 roscp fetch_moveit_config planning_context.launch launch
 roscp fetch_moveit_config kinematics.yaml config

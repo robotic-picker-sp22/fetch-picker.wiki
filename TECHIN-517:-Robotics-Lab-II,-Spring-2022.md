@@ -47,8 +47,12 @@ If you are not familiar with C++, consider reading through the [C++ crash course
 
 ## Week 6
 - [[Lab 32: Point cloud segmentation via clustering]]
-- [[Lab 33: Fitting bounding boxes]]
-- [[Lab 34: Object Recognition]]
+- [[Lab 33: Object Recognition]]
+
+
+## Week 7
+- [[Lab 34: Perception-enabled picking]]
+
 
 
 ## Bonus tutorials

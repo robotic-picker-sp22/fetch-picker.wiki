@@ -132,5 +132,5 @@ if __name__ == '__main__':
 Lastly, you will use marker perception to make a bin point cloud cropper that is robust to movements of the shelf.
 Create a demo called `bin_marker_cropper.py` in which the robot detects one or two AR markers attached to the shelf at a fixed configuration and updates the parameters for the cropper that you wrote in Lab 29. Since the bin remains at a fixed pose relative to the marker, the pose of the marker should help you figure out the pose of the bin as the shelf moves around. After tuning your marker-enabled smart cropper in simulation with the hallucinated data, test it on the real robot with different poses of the shelf.
 
-Since the shelf rotation can change (which will be detected with the marker transform), you will need to use `setRotation` and `setTransform` from ![CropBox](https://pointclouds.org/documentation/classpcl_1_1_crop_box_3_01pcl_1_1_p_c_l_point_cloud2_01_4.html).
+Since the shelf rotation can change (which will be detected with the marker transform), you will need to use `setRotation` and `setTransform` from [CropBox](https://pointclouds.org/documentation/classpcl_1_1_crop_box_3_01pcl_1_1_p_c_l_point_cloud2_01_4.html).
 

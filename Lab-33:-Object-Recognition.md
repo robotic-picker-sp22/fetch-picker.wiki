@@ -778,7 +778,7 @@ vim extract_features.sh
 
 **extract_features.sh**
 ```bash
-. /opt/ros/indigo/setup.bash
+. /opt/ros/noetic/setup.bash
 . ~/catkin_ws/devel/setup.bash
 
 rm -rf combined_labels
